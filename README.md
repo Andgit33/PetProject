@@ -150,15 +150,6 @@ python -m compileall src UI.py
 
 ---
 
-## Security Notes
-
-- Source destination files under `data/destinations/` are never mutated at runtime.
-- UI components that render HTML escape dynamic text before display.
-- There is no `eval`/`exec` usage and no embedded credentials in the repository.
-- Geocoding is best-effort and optional. If geopy/Nominatim is unavailable, the app degrades gracefully.
-
----
-
 ## Deployment Checklist
 
 1. Use Python `3.11` (`runtime.txt` is pinned to 3.11).
