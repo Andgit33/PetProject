@@ -1,0 +1,57 @@
+{
+  "name": "Ladakh",
+  "location": "Ladakh Region",
+  "state": "Ladakh",
+  "country": "India",
+  "description": "A high-altitude desert region with dramatic passes, monasteries, and turquoise lakes. Ladakh is a bucket-list road trip and trekking destination.",
+  "activities": [
+    "road tripping",
+    "trekking",
+    "monastery visits",
+    "motorcycling",
+    "camping",
+    "river rafting",
+    "photography",
+    "stargazing"
+  ],
+  "scenery": [
+    "high mountain passes",
+    "barren valleys",
+    "alpine lakes",
+    "snow peaks",
+    "monasteries",
+    "desert plateaus",
+    "river canyons"
+  ],
+  "amenities": [
+    "guesthouses",
+    "hotels",
+    "camping sites",
+    "tour operators",
+    "local restaurants",
+    "transport rentals"
+  ],
+  "best_season": [
+    "summer",
+    "early fall"
+  ],
+  "travel_time": "Flight to Leh or multi-day road journey from Manali",
+  "nearby_attractions": [
+    "Pangong Lake",
+    "Nubra Valley",
+    "Khardung La",
+    "Tso Moriri",
+    "Leh Palace",
+    "Magnetic Hill"
+  ],
+  "keywords": [
+    "high altitude",
+    "road trip",
+    "mountains",
+    "adventure",
+    "monasteries",
+    "lakes"
+  ],
+  "latitude": 34.1526,
+  "longitude": 77.577
+}

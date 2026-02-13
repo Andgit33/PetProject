@@ -1,0 +1,57 @@
+{
+  "name": "Cairns",
+  "location": "Queensland",
+  "state": "QLD",
+  "country": "Australia",
+  "description": "A tropical gateway city for reef and rainforest adventures in far north Queensland. Cairns is ideal as a base for Great Barrier Reef trips and scenic drives.",
+  "activities": [
+    "snorkeling",
+    "scuba diving",
+    "reef cruises",
+    "rainforest tours",
+    "road tripping",
+    "photography",
+    "beach relaxation",
+    "wildlife watching"
+  ],
+  "scenery": [
+    "coral reefs",
+    "tropical coastline",
+    "rainforest mountains",
+    "waterfalls",
+    "beaches",
+    "mangroves",
+    "ocean horizons"
+  ],
+  "amenities": [
+    "hotels",
+    "resorts",
+    "restaurants",
+    "tour operators",
+    "marinas",
+    "car rentals"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight to Cairns Airport",
+  "nearby_attractions": [
+    "Great Barrier Reef",
+    "Daintree Rainforest",
+    "Kuranda",
+    "Palm Cove",
+    "Atherton Tablelands",
+    "Fitzroy Island"
+  ],
+  "keywords": [
+    "reef",
+    "tropical",
+    "adventure",
+    "snorkeling",
+    "road trip",
+    "rainforest"
+  ],
+  "latitude": -16.9186,
+  "longitude": 145.7781
+}

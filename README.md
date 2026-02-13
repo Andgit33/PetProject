@@ -1,6 +1,6 @@
 # Road Trip Planner
 
-Discover destinations that actually match your travel vibe. Road Trip Planner combines a curated catalog of 50 hand-crafted locations with semantic search, weighted scoring, and an expressive Streamlit UI so you can describe your ideal getaway and get tailored suggestions instantly.
+Discover destinations that actually match your travel vibe. Road Trip Planner combines a curated catalog of 124 hand-crafted locations with semantic search, weighted scoring, and an expressive Streamlit UI so you can describe your ideal getaway and get tailored suggestions instantly.
 
 ---
 
@@ -15,7 +15,7 @@ Discover destinations that actually match your travel vibe. Road Trip Planner co
 
 ## How It Works
 
-1. **Destination catalog** – `data/destinations/` holds JSON profiles describing activities, scenery, amenities, and metadata for 50 destinations.
+1. **Destination catalog** – `data/destinations/` holds JSON profiles describing activities, scenery, amenities, and metadata for 124 destinations.
 2. **Index building** – `src/build_index.py` turns each profile into four embeddings (activities, scenery, amenities, location) using `sentence-transformers/paraphrase-MiniLM-L3-v2` and stores them in FAISS indices under `data/derived/index/`.
 3. **Semantic search** – `TripPlanner` (in `src/query.py`) embeds your query, performs cosine-similarity search across every destination, applies your weights, and returns ranked matches.
 4. **Streamlit experience** – `UI.py` acts as a thin orchestrator over modular app layers (`src/app/views`, `src/app/components`, `src/app/services`), including map-first exploration, comparison studio, itinerary mode, and shareable URL state.

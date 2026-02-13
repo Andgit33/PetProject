@@ -1,0 +1,57 @@
+{
+  "name": "Mamanuca Islands",
+  "location": "Western Division",
+  "state": null,
+  "country": "Fiji",
+  "description": "A tropical archipelago with coral reefs, soft beaches, and warm waters year-round. The Mamanucas are ideal for snorkeling, diving, and island hopping.",
+  "activities": [
+    "snorkeling",
+    "scuba diving",
+    "island hopping",
+    "beach relaxation",
+    "sailing",
+    "surfing",
+    "kayaking",
+    "sunset cruises"
+  ],
+  "scenery": [
+    "coral reefs",
+    "white-sand beaches",
+    "palm islands",
+    "turquoise waters",
+    "lagoon channels",
+    "sunset skies",
+    "tropical coastlines"
+  ],
+  "amenities": [
+    "island resorts",
+    "beach villas",
+    "restaurants",
+    "boat transfers",
+    "dive centers",
+    "spa services"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight to Nadi, then boat or seaplane transfer",
+  "nearby_attractions": [
+    "Malolo Island",
+    "Cloud 9",
+    "Monuriki Island",
+    "Castaway Island",
+    "Tavarua",
+    "Musket Cove"
+  ],
+  "keywords": [
+    "island",
+    "beaches",
+    "reef",
+    "snorkeling",
+    "relaxation",
+    "tropical"
+  ],
+  "latitude": -17.678,
+  "longitude": 177.153
+}

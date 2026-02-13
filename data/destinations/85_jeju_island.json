@@ -1,0 +1,58 @@
+{
+  "name": "Jeju Island",
+  "location": "Jeju",
+  "state": null,
+  "country": "South Korea",
+  "description": "A volcanic island with lava tubes, waterfalls, and scenic coastal roads. Jeju is popular for nature breaks, hikes, and seaside relaxation.",
+  "activities": [
+    "hiking",
+    "coastal drives",
+    "beach relaxation",
+    "cave exploration",
+    "waterfall visits",
+    "cycling",
+    "photography",
+    "seafood dining"
+  ],
+  "scenery": [
+    "volcanic peaks",
+    "lava fields",
+    "waterfalls",
+    "coastlines",
+    "beaches",
+    "forests",
+    "crater landscapes"
+  ],
+  "amenities": [
+    "resorts",
+    "hotels",
+    "restaurants",
+    "car rentals",
+    "tour operators",
+    "visitor centers"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Short flight from Seoul to Jeju International Airport",
+  "nearby_attractions": [
+    "Hallasan",
+    "Seongsan Ilchulbong",
+    "Manjanggul Cave",
+    "Cheonjiyeon Falls",
+    "Jeju Olle Trails",
+    "Udo Island"
+  ],
+  "keywords": [
+    "island",
+    "volcanic",
+    "coastal",
+    "hiking",
+    "nature",
+    "scenic drive"
+  ],
+  "latitude": 33.4996,
+  "longitude": 126.5312
+}

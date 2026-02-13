@@ -1,0 +1,57 @@
+{
+  "name": "Tahiti",
+  "location": "Society Islands",
+  "state": null,
+  "country": "French Polynesia",
+  "description": "The main island of French Polynesia with volcanic interiors, black-sand beaches, and coastal drives. Tahiti is a hub for onward island itineraries including Bora Bora.",
+  "activities": [
+    "coastal drives",
+    "snorkeling",
+    "hiking",
+    "waterfall visits",
+    "market visits",
+    "surfing",
+    "photography",
+    "boat tours"
+  ],
+  "scenery": [
+    "volcanic mountains",
+    "lagoon coastlines",
+    "waterfalls",
+    "black-sand beaches",
+    "reef shallows",
+    "tropical valleys",
+    "ocean viewpoints"
+  ],
+  "amenities": [
+    "hotels",
+    "resorts",
+    "restaurants",
+    "car rentals",
+    "ferry links",
+    "tour operators"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "International flights to Papeete",
+  "nearby_attractions": [
+    "Papeete",
+    "Moorea",
+    "Bora Bora",
+    "Fautaua Falls",
+    "Papenoo Valley",
+    "Point Venus"
+  ],
+  "keywords": [
+    "island",
+    "volcanic",
+    "lagoon",
+    "beaches",
+    "scenic drive",
+    "tropical"
+  ],
+  "latitude": -17.6509,
+  "longitude": -149.426
+}

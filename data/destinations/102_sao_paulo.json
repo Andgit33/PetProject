@@ -1,0 +1,58 @@
+{
+  "name": "Sao Paulo",
+  "location": "Southeast Brazil",
+  "state": "SP",
+  "country": "Brazil",
+  "description": "Brazil's largest city, known for dynamic food culture, museums, and urban energy. Sao Paulo serves as a practical hub for southeastern Brazil itineraries.",
+  "activities": [
+    "city exploration",
+    "museum visits",
+    "dining",
+    "shopping",
+    "nightlife",
+    "street art tours",
+    "cultural events",
+    "photography"
+  ],
+  "scenery": [
+    "urban skyline",
+    "city parks",
+    "historic districts",
+    "avenues",
+    "cultural neighborhoods",
+    "architectural landmarks",
+    "street scenes"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "metro network",
+    "shopping districts",
+    "museums",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "fall",
+    "winter"
+  ],
+  "travel_time": "International and domestic flights to Sao Paulo airports",
+  "nearby_attractions": [
+    "Avenida Paulista",
+    "Ibirapuera Park",
+    "Liberdade",
+    "Sao Paulo Museum of Art",
+    "Paraty",
+    "Rio de Janeiro"
+  ],
+  "keywords": [
+    "city",
+    "culture",
+    "food",
+    "urban",
+    "nightlife",
+    "hub"
+  ],
+  "latitude": -23.5505,
+  "longitude": -46.6333
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Big Sur",
+  "location": "California Central Coast",
+  "state": "CA",
+  "country": "USA",
+  "description": "A rugged Pacific coastline with towering cliffs, redwood groves, and winding scenic highways. Big Sur is one of the most beautiful road trip stretches in the US.",
+  "activities": [
+    "coastal drives",
+    "hiking",
+    "camping",
+    "beach walks",
+    "photography",
+    "whale watching",
+    "picnicking",
+    "waterfall viewing"
+  ],
+  "scenery": [
+    "ocean cliffs",
+    "redwood forests",
+    "rocky beaches",
+    "sea arches",
+    "coastal mountains",
+    "foggy vistas",
+    "waterfalls"
+  ],
+  "amenities": [
+    "boutique lodges",
+    "campgrounds",
+    "cafes",
+    "restaurants",
+    "viewpoints",
+    "visitor services"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Drive via Highway 1 from San Francisco or Los Angeles",
+  "nearby_attractions": [
+    "Bixby Creek Bridge",
+    "McWay Falls",
+    "Pfeiffer Beach",
+    "Point Lobos",
+    "Julia Pfeiffer Burns Park",
+    "Carmel-by-the-Sea"
+  ],
+  "keywords": [
+    "coastline",
+    "road trip",
+    "pacific",
+    "redwoods",
+    "scenic drive",
+    "photography"
+  ],
+  "latitude": 36.2704,
+  "longitude": -121.8081
+}

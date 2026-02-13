@@ -1,0 +1,57 @@
+{
+  "name": "Male Atoll",
+  "location": "Kaafu Atoll",
+  "state": null,
+  "country": "Maldives",
+  "description": "The central atoll around Male with easy-access resort islands, dive sites, and clear lagoons. It is a practical base for short Maldives island itineraries.",
+  "activities": [
+    "snorkeling",
+    "scuba diving",
+    "resort stays",
+    "island hopping",
+    "sunset cruises",
+    "paddleboarding",
+    "beach relaxation",
+    "photography"
+  ],
+  "scenery": [
+    "turquoise lagoons",
+    "coral reefs",
+    "sandbanks",
+    "palm islands",
+    "clear waters",
+    "sunset horizons",
+    "tropical coastlines"
+  ],
+  "amenities": [
+    "resorts",
+    "hotels",
+    "speedboat transfers",
+    "dive centers",
+    "restaurants",
+    "spa facilities"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight to Velana International Airport, then boat transfer",
+  "nearby_attractions": [
+    "Male",
+    "Hulhumale",
+    "North Male reefs",
+    "South Male reefs",
+    "Maldives",
+    "Resort islands"
+  ],
+  "keywords": [
+    "island",
+    "lagoon",
+    "snorkeling",
+    "diving",
+    "beaches",
+    "tropical"
+  ],
+  "latitude": 4.1755,
+  "longitude": 73.5093
+}

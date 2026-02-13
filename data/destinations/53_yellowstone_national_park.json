@@ -1,0 +1,57 @@
+{
+  "name": "Yellowstone National Park",
+  "location": "Wyoming/Montana/Idaho",
+  "state": "WY/MT/ID",
+  "country": "USA",
+  "description": "The world's first national park, renowned for geothermal wonders, alpine lakes, and abundant wildlife. Yellowstone blends dramatic nature with easy-access scenic loops.",
+  "activities": [
+    "geyser viewing",
+    "hiking",
+    "wildlife safaris",
+    "camping",
+    "fishing",
+    "photography",
+    "hot spring viewing",
+    "scenic drives"
+  ],
+  "scenery": [
+    "geysers",
+    "hot springs",
+    "forests",
+    "rivers",
+    "waterfalls",
+    "mountains",
+    "meadows"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "visitor centers",
+    "restaurants",
+    "general stores",
+    "guided tours"
+  ],
+  "best_season": [
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flight to Bozeman or Jackson, then drive to park gates",
+  "nearby_attractions": [
+    "Old Faithful",
+    "Grand Prismatic Spring",
+    "Yellowstone Lake",
+    "Lamar Valley",
+    "Mammoth Hot Springs",
+    "Grand Teton National Park"
+  ],
+  "keywords": [
+    "geothermal",
+    "wildlife",
+    "national park",
+    "nature",
+    "road trip",
+    "hiking"
+  ],
+  "latitude": 44.428,
+  "longitude": -110.5885
+}

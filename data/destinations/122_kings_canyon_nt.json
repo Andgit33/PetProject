@@ -1,0 +1,58 @@
+{
+  "name": "Kings Canyon NT",
+  "location": "Northern Territory",
+  "state": "NT",
+  "country": "Australia",
+  "description": "A red-rock canyon in central Australia known for rim hikes and dramatic outback views. Kings Canyon is a classic stop between Alice Springs and Uluru.",
+  "activities": [
+    "hiking",
+    "road tripping",
+    "sunrise walks",
+    "camping",
+    "photography",
+    "4x4 touring",
+    "stargazing",
+    "nature walks"
+  ],
+  "scenery": [
+    "sandstone canyon",
+    "desert domes",
+    "red rock cliffs",
+    "outback plains",
+    "gorge trails",
+    "sunset landscapes",
+    "open skies"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "restaurants",
+    "fuel services",
+    "tour operators",
+    "visitor facilities"
+  ],
+  "best_season": [
+    "winter",
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Drive from Alice Springs on outback routes",
+  "nearby_attractions": [
+    "Uluru",
+    "Alice Springs",
+    "Watarrka National Park",
+    "Garden of Eden",
+    "Kata Tjuta",
+    "Outback Way"
+  ],
+  "keywords": [
+    "outback",
+    "canyon",
+    "road trip",
+    "desert",
+    "hiking",
+    "landscapes"
+  ],
+  "latitude": -24.261,
+  "longitude": 131.486
+}

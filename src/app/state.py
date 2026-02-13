@@ -119,7 +119,7 @@ def parse_query_param_payload(params: Mapping[str, object]) -> Dict[str, object]
     candidate_value = _first_value(params.get("cand"))
     if candidate_value:
         try:
-            payload["candidate_k"] = max(5, min(100, int(candidate_value)))
+            payload["candidate_k"] = max(5, min(500, int(candidate_value)))
         except ValueError:
             pass
 
@@ -193,7 +193,7 @@ def init_session_state() -> None:
         "filter_budget": "Any Budget",
         "filter_season": "Any Season",
         "top_k": 5,
-        "candidate_k": 50,
+        "candidate_k": 124,
         "diversity_mode": False,
         "diversity_lambda": 0.75,
         "last_results": [],

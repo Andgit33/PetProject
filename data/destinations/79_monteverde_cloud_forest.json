@@ -1,0 +1,57 @@
+{
+  "name": "Monteverde Cloud Forest",
+  "location": "Puntarenas Province",
+  "state": null,
+  "country": "Costa Rica",
+  "description": "A misty highland reserve known for cloud forests, hanging bridges, and rich biodiversity. Monteverde offers immersive wildlife and forest experiences.",
+  "activities": [
+    "canopy tours",
+    "hiking",
+    "birdwatching",
+    "night walks",
+    "zip lining",
+    "photography",
+    "coffee tours",
+    "nature education"
+  ],
+  "scenery": [
+    "cloud forest",
+    "canopy bridges",
+    "mountain ridges",
+    "waterfalls",
+    "orchids",
+    "misty valleys",
+    "forest trails"
+  ],
+  "amenities": [
+    "eco-lodges",
+    "guesthouses",
+    "restaurants",
+    "guided tours",
+    "transport shuttles",
+    "visitor centers"
+  ],
+  "best_season": [
+    "dry season",
+    "green season"
+  ],
+  "travel_time": "Flight to San Jose, then mountain drive to Monteverde",
+  "nearby_attractions": [
+    "Monteverde Reserve",
+    "Santa Elena Reserve",
+    "Selvatura Park",
+    "Curi Cancha",
+    "Arenal",
+    "Sky Walk"
+  ],
+  "keywords": [
+    "cloud forest",
+    "wildlife",
+    "adventure",
+    "hiking",
+    "nature",
+    "eco travel"
+  ],
+  "latitude": 10.3009,
+  "longitude": -84.8168
+}

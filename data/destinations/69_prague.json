@@ -1,0 +1,58 @@
+{
+  "name": "Prague",
+  "location": "Bohemia",
+  "state": null,
+  "country": "Czech Republic",
+  "description": "A storybook city with gothic spires, medieval streets, and riverfront charm. Prague is known for architecture, culture, and walkable historic districts.",
+  "activities": [
+    "walking tours",
+    "castle visits",
+    "museum visits",
+    "river cruises",
+    "dining",
+    "photography",
+    "concerts",
+    "cafe hopping"
+  ],
+  "scenery": [
+    "old town squares",
+    "bridges",
+    "historic rooftops",
+    "castle hill",
+    "river views",
+    "church towers",
+    "cobbled lanes"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "trams",
+    "guided tours",
+    "museums",
+    "cafes"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Direct flights to Prague Vaclav Havel Airport",
+  "nearby_attractions": [
+    "Prague Castle",
+    "Charles Bridge",
+    "Old Town Square",
+    "Astronomical Clock",
+    "Mala Strana",
+    "Petrin Hill"
+  ],
+  "keywords": [
+    "historic",
+    "city",
+    "architecture",
+    "romantic",
+    "culture",
+    "walkable"
+  ],
+  "latitude": 50.0755,
+  "longitude": 14.4378
+}

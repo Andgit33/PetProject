@@ -1,0 +1,58 @@
+{
+  "name": "Kauai",
+  "location": "Hawaii",
+  "state": "HI",
+  "country": "USA",
+  "description": "Known as the Garden Isle, Kauai offers lush valleys, dramatic sea cliffs, and secluded beaches. It is ideal for travelers seeking tropical landscapes and outdoor adventure.",
+  "activities": [
+    "hiking",
+    "snorkeling",
+    "kayaking",
+    "beach relaxation",
+    "helicopter tours",
+    "surfing",
+    "boat cruises",
+    "photography"
+  ],
+  "scenery": [
+    "tropical valleys",
+    "sea cliffs",
+    "waterfalls",
+    "rainforests",
+    "beaches",
+    "canyons",
+    "coastal trails"
+  ],
+  "amenities": [
+    "beach resorts",
+    "vacation rentals",
+    "restaurants",
+    "tour operators",
+    "car rentals",
+    "spas"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flight to Lihue Airport",
+  "nearby_attractions": [
+    "Na Pali Coast",
+    "Waimea Canyon",
+    "Hanalei Bay",
+    "Wailua Falls",
+    "Poipu Beach",
+    "Kalalau Trail"
+  ],
+  "keywords": [
+    "tropical",
+    "island",
+    "beaches",
+    "waterfalls",
+    "hiking",
+    "adventure"
+  ],
+  "latitude": 22.0964,
+  "longitude": -159.5261
+}

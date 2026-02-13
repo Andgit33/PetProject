@@ -1,0 +1,57 @@
+{
+  "name": "Glacier National Park",
+  "location": "Montana",
+  "state": "MT",
+  "country": "USA",
+  "description": "An alpine wilderness of jagged peaks, glacial lakes, and scenic mountain roads. Glacier is a top destination for hikers and wildlife enthusiasts.",
+  "activities": [
+    "hiking",
+    "wildlife watching",
+    "boating",
+    "camping",
+    "photography",
+    "scenic drives",
+    "fishing",
+    "backpacking"
+  ],
+  "scenery": [
+    "glacial lakes",
+    "alpine meadows",
+    "snow-capped peaks",
+    "valleys",
+    "waterfalls",
+    "forests",
+    "mountain passes"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "visitor centers",
+    "shuttle buses",
+    "restaurants",
+    "boat tours"
+  ],
+  "best_season": [
+    "summer",
+    "early fall"
+  ],
+  "travel_time": "Flight to Kalispell, then drive to West Glacier",
+  "nearby_attractions": [
+    "Going-to-the-Sun Road",
+    "Lake McDonald",
+    "Many Glacier",
+    "Logan Pass",
+    "Two Medicine",
+    "Waterton Lakes"
+  ],
+  "keywords": [
+    "alpine",
+    "glacial lakes",
+    "hiking",
+    "wildlife",
+    "national park",
+    "scenic drive"
+  ],
+  "latitude": 48.7596,
+  "longitude": -113.787
+}

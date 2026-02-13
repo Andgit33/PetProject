@@ -1,0 +1,57 @@
+{
+  "name": "Luang Prabang",
+  "location": "Luang Prabang Province",
+  "state": null,
+  "country": "Laos",
+  "description": "A serene UNESCO town at the confluence of two rivers, known for temples, colonial charm, and nearby waterfalls. Luang Prabang is ideal for slow cultural travel.",
+  "activities": [
+    "temple visits",
+    "river cruises",
+    "market walks",
+    "waterfall day trips",
+    "cooking classes",
+    "cycling",
+    "photography",
+    "cafe hopping"
+  ],
+  "scenery": [
+    "riverbanks",
+    "temple roofs",
+    "colonial streets",
+    "jungle hills",
+    "waterfalls",
+    "sunset viewpoints",
+    "traditional villages"
+  ],
+  "amenities": [
+    "boutique hotels",
+    "guesthouses",
+    "restaurants",
+    "tour operators",
+    "night markets",
+    "spa services"
+  ],
+  "best_season": [
+    "winter",
+    "spring"
+  ],
+  "travel_time": "Flights to Luang Prabang with regional connections",
+  "nearby_attractions": [
+    "Kuang Si Falls",
+    "Mount Phousi",
+    "Royal Palace Museum",
+    "Mekong River",
+    "Pak Ou Caves",
+    "Night Market"
+  ],
+  "keywords": [
+    "culture",
+    "river",
+    "temples",
+    "historic",
+    "relaxed",
+    "waterfalls"
+  ],
+  "latitude": 19.8856,
+  "longitude": 102.1347
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Cape Town",
+  "location": "Western Cape",
+  "state": null,
+  "country": "South Africa",
+  "description": "A coastal city framed by Table Mountain, vineyards, and scenic peninsulas. Cape Town offers beaches, food culture, and easy access to nature and wildlife.",
+  "activities": [
+    "city tours",
+    "hiking",
+    "beach visits",
+    "wine tasting",
+    "coastal drives",
+    "boat tours",
+    "dining",
+    "photography"
+  ],
+  "scenery": [
+    "mountain backdrop",
+    "ocean bays",
+    "beaches",
+    "cliff roads",
+    "vineyards",
+    "harborfront",
+    "peninsula views"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "tour operators",
+    "car rentals",
+    "wine estates",
+    "guides"
+  ],
+  "best_season": [
+    "summer",
+    "spring",
+    "fall"
+  ],
+  "travel_time": "International flights to Cape Town International Airport",
+  "nearby_attractions": [
+    "Table Mountain",
+    "Cape Point",
+    "Boulders Beach",
+    "V and A Waterfront",
+    "Stellenbosch",
+    "Robben Island"
+  ],
+  "keywords": [
+    "city",
+    "coastal",
+    "mountains",
+    "wine",
+    "beaches",
+    "scenic drive"
+  ],
+  "latitude": -33.9249,
+  "longitude": 18.4241
+}

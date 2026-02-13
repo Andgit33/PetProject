@@ -1,0 +1,58 @@
+{
+  "name": "Dolomites",
+  "location": "South Tyrol/Trentino",
+  "state": null,
+  "country": "Italy",
+  "description": "A UNESCO alpine region with jagged limestone peaks, scenic passes, and postcard villages. The Dolomites are ideal for hiking, skiing, and mountain road trips.",
+  "activities": [
+    "hiking",
+    "via ferrata",
+    "skiing",
+    "mountain biking",
+    "scenic drives",
+    "photography",
+    "cable car rides",
+    "hut-to-hut trekking"
+  ],
+  "scenery": [
+    "alpine peaks",
+    "meadows",
+    "lakes",
+    "valleys",
+    "mountain passes",
+    "pine forests",
+    "dramatic cliffs"
+  ],
+  "amenities": [
+    "mountain lodges",
+    "hotels",
+    "cable cars",
+    "restaurants",
+    "ski resorts",
+    "trail infrastructure"
+  ],
+  "best_season": [
+    "summer",
+    "winter",
+    "early fall"
+  ],
+  "travel_time": "Flight to Venice or Innsbruck, then drive",
+  "nearby_attractions": [
+    "Tre Cime",
+    "Seceda",
+    "Lago di Braies",
+    "Val Gardena",
+    "Cortina d Ampezzo",
+    "Sella Pass"
+  ],
+  "keywords": [
+    "alpine",
+    "mountains",
+    "hiking",
+    "skiing",
+    "scenic drive",
+    "adventure"
+  ],
+  "latitude": 46.4102,
+  "longitude": 11.844
+}

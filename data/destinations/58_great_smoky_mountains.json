@@ -1,0 +1,58 @@
+{
+  "name": "Great Smoky Mountains",
+  "location": "Tennessee/North Carolina",
+  "state": "TN/NC",
+  "country": "USA",
+  "description": "The most visited US national park, known for misty ridgelines, waterfalls, and biodiverse forests. It offers easy access for families and nature lovers alike.",
+  "activities": [
+    "hiking",
+    "waterfall hikes",
+    "wildlife watching",
+    "camping",
+    "scenic drives",
+    "photography",
+    "historical walks",
+    "fishing"
+  ],
+  "scenery": [
+    "misty mountains",
+    "forests",
+    "waterfalls",
+    "streams",
+    "wildflower meadows",
+    "historic cabins",
+    "mountain vistas"
+  ],
+  "amenities": [
+    "cabins",
+    "campgrounds",
+    "visitor centers",
+    "restaurants",
+    "family attractions",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flight to Knoxville or Asheville, then drive to park towns",
+  "nearby_attractions": [
+    "Clingmans Dome",
+    "Cades Cove",
+    "Roaring Fork",
+    "Laurel Falls",
+    "Gatlinburg",
+    "Blue Ridge Parkway"
+  ],
+  "keywords": [
+    "mountains",
+    "forests",
+    "family friendly",
+    "waterfalls",
+    "hiking",
+    "road trip"
+  ],
+  "latitude": 35.6532,
+  "longitude": -83.507
+}

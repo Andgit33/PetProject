@@ -1,0 +1,57 @@
+{
+  "name": "Praslin Island",
+  "location": "Inner Seychelles",
+  "state": null,
+  "country": "Seychelles",
+  "description": "A lush granitic island in Seychelles known for quiet beaches and nature reserves. Praslin works well in multi-stop itineraries with Mahe and La Digue.",
+  "activities": [
+    "beach relaxation",
+    "snorkeling",
+    "island hopping",
+    "nature walks",
+    "boat tours",
+    "photography",
+    "swimming",
+    "seafood dining"
+  ],
+  "scenery": [
+    "granite boulders",
+    "white-sand beaches",
+    "turquoise waters",
+    "palm forests",
+    "island coves",
+    "reef shallows",
+    "sunset bays"
+  ],
+  "amenities": [
+    "beach resorts",
+    "guesthouses",
+    "restaurants",
+    "ferry links",
+    "tour operators",
+    "water sports centers"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight or ferry from Mahe",
+  "nearby_attractions": [
+    "Anse Lazio",
+    "Vallee de Mai",
+    "La Digue",
+    "Mahe",
+    "Curieuse Island",
+    "Cote d Or"
+  ],
+  "keywords": [
+    "island",
+    "beaches",
+    "snorkeling",
+    "nature",
+    "relaxation",
+    "tropical"
+  ],
+  "latitude": -4.3317,
+  "longitude": 55.7284
+}

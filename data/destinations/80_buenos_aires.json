@@ -1,0 +1,57 @@
+{
+  "name": "Buenos Aires",
+  "location": "Buenos Aires",
+  "state": null,
+  "country": "Argentina",
+  "description": "A vibrant capital known for tango, grand avenues, and a celebrated culinary scene. Buenos Aires offers rich culture, nightlife, and historic neighborhoods.",
+  "activities": [
+    "city walks",
+    "tango shows",
+    "dining",
+    "museum visits",
+    "shopping",
+    "nightlife",
+    "street art tours",
+    "photography"
+  ],
+  "scenery": [
+    "historic boulevards",
+    "urban plazas",
+    "colorful districts",
+    "riverfront parks",
+    "european architecture",
+    "cafes",
+    "city skylines"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "subway network",
+    "theaters",
+    "cafes",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "fall"
+  ],
+  "travel_time": "International flights to Ezeiza Airport",
+  "nearby_attractions": [
+    "San Telmo",
+    "La Boca",
+    "Recoleta",
+    "Palermo",
+    "Teatro Colon",
+    "Puerto Madero"
+  ],
+  "keywords": [
+    "city",
+    "culture",
+    "tango",
+    "food",
+    "nightlife",
+    "historic"
+  ],
+  "latitude": -34.6037,
+  "longitude": -58.3816
+}

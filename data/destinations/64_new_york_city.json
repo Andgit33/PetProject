@@ -1,0 +1,58 @@
+{
+  "name": "New York City",
+  "location": "New York",
+  "state": "NY",
+  "country": "USA",
+  "description": "A global metropolis known for iconic skyline views, arts, dining, and nonstop cultural energy. NYC offers world-class museums, neighborhoods, and entertainment.",
+  "activities": [
+    "museums",
+    "broadway shows",
+    "shopping",
+    "dining",
+    "walking tours",
+    "parks",
+    "nightlife",
+    "photography"
+  ],
+  "scenery": [
+    "city skyline",
+    "historic neighborhoods",
+    "urban parks",
+    "riverfronts",
+    "bridges",
+    "architecture",
+    "street scenes"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "subway network",
+    "theaters",
+    "museums",
+    "shopping districts"
+  ],
+  "best_season": [
+    "spring",
+    "fall",
+    "winter holidays"
+  ],
+  "travel_time": "International and domestic flights to NYC airports",
+  "nearby_attractions": [
+    "Central Park",
+    "Times Square",
+    "Brooklyn Bridge",
+    "Metropolitan Museum",
+    "Statue of Liberty",
+    "High Line"
+  ],
+  "keywords": [
+    "city",
+    "culture",
+    "food",
+    "arts",
+    "urban",
+    "landmarks"
+  ],
+  "latitude": 40.7128,
+  "longitude": -74.006
+}

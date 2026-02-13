@@ -1,0 +1,57 @@
+{
+  "name": "Orlando",
+  "location": "Florida",
+  "state": "FL",
+  "country": "USA",
+  "description": "A world-famous leisure city with major theme parks, family attractions, and year-round warm weather. Orlando is ideal for entertainment-focused trips.",
+  "activities": [
+    "theme parks",
+    "shopping",
+    "dining",
+    "water parks",
+    "live shows",
+    "resort relaxation",
+    "family activities",
+    "golf"
+  ],
+  "scenery": [
+    "lakes",
+    "resort landscapes",
+    "urban entertainment districts",
+    "gardens",
+    "waterfront promenades",
+    "palm-lined boulevards",
+    "night skylines"
+  ],
+  "amenities": [
+    "resorts",
+    "hotels",
+    "restaurants",
+    "public transport",
+    "theme park shuttles",
+    "shopping centers"
+  ],
+  "best_season": [
+    "winter",
+    "spring"
+  ],
+  "travel_time": "Direct flights to Orlando International Airport",
+  "nearby_attractions": [
+    "Walt Disney World",
+    "Universal Orlando",
+    "SeaWorld",
+    "International Drive",
+    "Winter Park",
+    "Kennedy Space Center"
+  ],
+  "keywords": [
+    "family",
+    "theme parks",
+    "entertainment",
+    "warm weather",
+    "resorts",
+    "city"
+  ],
+  "latitude": 28.5383,
+  "longitude": -81.3792
+}

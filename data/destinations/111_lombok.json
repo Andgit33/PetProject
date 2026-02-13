@@ -1,0 +1,57 @@
+{
+  "name": "Lombok",
+  "location": "West Nusa Tenggara",
+  "state": null,
+  "country": "Indonesia",
+  "description": "An Indonesian island east of Bali with beaches, surf breaks, and the Rinjani volcano. Lombok is a natural extension for Bali-centered itineraries.",
+  "activities": [
+    "beach relaxation",
+    "surfing",
+    "hiking",
+    "snorkeling",
+    "island hopping",
+    "scenic drives",
+    "waterfall visits",
+    "photography"
+  ],
+  "scenery": [
+    "volcanic mountain",
+    "white-sand beaches",
+    "coastal cliffs",
+    "tropical forests",
+    "coral waters",
+    "rice fields",
+    "sunset bays"
+  ],
+  "amenities": [
+    "resorts",
+    "hotels",
+    "guesthouses",
+    "restaurants",
+    "boat services",
+    "tour operators"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight to Lombok or ferry from Bali",
+  "nearby_attractions": [
+    "Mount Rinjani",
+    "Gili Islands",
+    "Kuta Lombok",
+    "Bali",
+    "Tiu Kelep Waterfall",
+    "Senggigi"
+  ],
+  "keywords": [
+    "island",
+    "beaches",
+    "volcanic",
+    "surfing",
+    "adventure",
+    "tropical"
+  ],
+  "latitude": -8.65,
+  "longitude": 116.3249
+}

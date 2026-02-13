@@ -1,0 +1,58 @@
+{
+  "name": "Maui",
+  "location": "Hawaii",
+  "state": "HI",
+  "country": "USA",
+  "description": "A Hawaiian island known for volcanic landscapes, world-class beaches, and scenic coastal roads. Maui combines relaxation, ocean adventure, and mountain sunrises.",
+  "activities": [
+    "snorkeling",
+    "beach relaxation",
+    "surfing",
+    "whale watching",
+    "scenic drives",
+    "hiking",
+    "sunrise tours",
+    "photography"
+  ],
+  "scenery": [
+    "beaches",
+    "volcanic slopes",
+    "coastal cliffs",
+    "rainforests",
+    "waterfalls",
+    "coral reefs",
+    "sunset horizons"
+  ],
+  "amenities": [
+    "resorts",
+    "hotels",
+    "restaurants",
+    "spas",
+    "tour operators",
+    "car rentals"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "winter for whales"
+  ],
+  "travel_time": "Flight to Kahului Airport",
+  "nearby_attractions": [
+    "Road to Hana",
+    "Haleakala National Park",
+    "Molokini Crater",
+    "Kaanapali Beach",
+    "Iao Valley",
+    "Lahaina Coast"
+  ],
+  "keywords": [
+    "island",
+    "beaches",
+    "volcano",
+    "snorkeling",
+    "scenic drive",
+    "tropical"
+  ],
+  "latitude": 20.7984,
+  "longitude": -156.3319
+}

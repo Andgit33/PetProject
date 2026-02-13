@@ -1,0 +1,58 @@
+{
+  "name": "Atacama Desert",
+  "location": "Antofagasta Region",
+  "state": null,
+  "country": "Chile",
+  "description": "One of the driest places on Earth, featuring salt valleys, geysers, and high-altitude lagoons. Atacama offers extraordinary night skies and desert adventures.",
+  "activities": [
+    "stargazing",
+    "desert tours",
+    "sandboarding",
+    "geyser visits",
+    "lagoon tours",
+    "photography",
+    "hiking",
+    "bike tours"
+  ],
+  "scenery": [
+    "salt valleys",
+    "sand dunes",
+    "volcanoes",
+    "high desert plains",
+    "lagoon basins",
+    "geysers",
+    "night skies"
+  ],
+  "amenities": [
+    "boutique lodges",
+    "guesthouses",
+    "tour operators",
+    "restaurants",
+    "astronomy tours",
+    "car rentals"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flight to Calama, then drive to San Pedro de Atacama",
+  "nearby_attractions": [
+    "Valle de la Luna",
+    "El Tatio Geysers",
+    "Laguna Chaxa",
+    "Salar de Atacama",
+    "Piedras Rojas",
+    "Cejar Lagoon"
+  ],
+  "keywords": [
+    "desert",
+    "stargazing",
+    "adventure",
+    "volcanic",
+    "photography",
+    "nature"
+  ],
+  "latitude": -22.9087,
+  "longitude": -68.1997
+}

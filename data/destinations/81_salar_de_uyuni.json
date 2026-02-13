@@ -1,0 +1,57 @@
+{
+  "name": "Salar de Uyuni",
+  "location": "Potosi",
+  "state": null,
+  "country": "Bolivia",
+  "description": "The world's largest salt flat, famous for surreal mirror-like reflections during the wet season. Uyuni delivers one of the most unique landscapes on Earth.",
+  "activities": [
+    "4x4 expeditions",
+    "photography",
+    "stargazing",
+    "sunset tours",
+    "salt hotel visits",
+    "wildlife spotting",
+    "desert camping",
+    "landscape exploration"
+  ],
+  "scenery": [
+    "salt flats",
+    "mirror reflections",
+    "volcanic horizons",
+    "color lagoons",
+    "geysers",
+    "high-altitude desert",
+    "open skies"
+  ],
+  "amenities": [
+    "tour lodges",
+    "guesthouses",
+    "guided expeditions",
+    "local eateries",
+    "transport services",
+    "basic camps"
+  ],
+  "best_season": [
+    "dry season",
+    "wet season for reflections"
+  ],
+  "travel_time": "Flight or bus to Uyuni, then 4x4 tour",
+  "nearby_attractions": [
+    "Incahuasi Island",
+    "Train Cemetery",
+    "Laguna Colorada",
+    "Sol de Manana",
+    "Eduardo Avaroa Reserve",
+    "Tunupa Volcano"
+  ],
+  "keywords": [
+    "salt flats",
+    "surreal",
+    "photography",
+    "desert",
+    "adventure",
+    "stargazing"
+  ],
+  "latitude": -20.1338,
+  "longitude": -67.4891
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Rome",
+  "location": "Lazio",
+  "state": null,
+  "country": "Italy",
+  "description": "The Eternal City blends ancient ruins, grand piazzas, and vibrant street life. Rome is a top destination for history, architecture, and classic Italian cuisine.",
+  "activities": [
+    "historical tours",
+    "museum visits",
+    "dining",
+    "walking tours",
+    "church visits",
+    "gelato tasting",
+    "photography",
+    "shopping"
+  ],
+  "scenery": [
+    "ancient ruins",
+    "baroque squares",
+    "fountains",
+    "historic streets",
+    "domes",
+    "riverbanks",
+    "monuments"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "cafes",
+    "public transportation",
+    "guided tours",
+    "museums"
+  ],
+  "best_season": [
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Direct flights to Rome Fiumicino Airport",
+  "nearby_attractions": [
+    "Colosseum",
+    "Roman Forum",
+    "Trevi Fountain",
+    "Vatican Museums",
+    "Pantheon",
+    "Piazza Navona"
+  ],
+  "keywords": [
+    "historic",
+    "city",
+    "culture",
+    "architecture",
+    "food",
+    "landmarks"
+  ],
+  "latitude": 41.9028,
+  "longitude": 12.4964
+}

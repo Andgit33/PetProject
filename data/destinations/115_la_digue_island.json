@@ -1,0 +1,57 @@
+{
+  "name": "La Digue Island",
+  "location": "Inner Seychelles",
+  "state": null,
+  "country": "Seychelles",
+  "description": "A small island in Seychelles known for granite boulders, turquoise bays, and cycling-friendly roads. La Digue works well with Praslin and Mahe island itineraries.",
+  "activities": [
+    "cycling",
+    "beach relaxation",
+    "snorkeling",
+    "island hopping",
+    "swimming",
+    "photography",
+    "boat tours",
+    "nature walks"
+  ],
+  "scenery": [
+    "granite beaches",
+    "clear bays",
+    "palm coastlines",
+    "reef shallows",
+    "island paths",
+    "sunset coves",
+    "tropical inlets"
+  ],
+  "amenities": [
+    "guesthouses",
+    "boutique hotels",
+    "restaurants",
+    "bike rentals",
+    "ferry links",
+    "tour operators"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Ferry transfer from Praslin or Mahe",
+  "nearby_attractions": [
+    "Anse Source d Argent",
+    "Praslin Island",
+    "Seychelles",
+    "Grand Anse",
+    "L Union Estate",
+    "Coco Island"
+  ],
+  "keywords": [
+    "island",
+    "beaches",
+    "snorkeling",
+    "cycling",
+    "tropical",
+    "relaxation"
+  ],
+  "latitude": -4.3591,
+  "longitude": 55.8421
+}

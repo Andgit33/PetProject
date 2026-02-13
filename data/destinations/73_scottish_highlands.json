@@ -1,0 +1,58 @@
+{
+  "name": "Scottish Highlands",
+  "location": "Highland",
+  "state": null,
+  "country": "United Kingdom",
+  "description": "A rugged northern region of lochs, glens, and moorland roads, perfect for scenic drives and outdoor exploration. The Highlands deliver dramatic weather and wild beauty.",
+  "activities": [
+    "road tripping",
+    "hiking",
+    "castle visits",
+    "wildlife watching",
+    "whisky tasting",
+    "photography",
+    "boat tours",
+    "camping"
+  ],
+  "scenery": [
+    "mountains",
+    "lochs",
+    "valleys",
+    "moorlands",
+    "coastlines",
+    "waterfalls",
+    "historic ruins"
+  ],
+  "amenities": [
+    "guesthouses",
+    "hotels",
+    "pubs",
+    "tour operators",
+    "campgrounds",
+    "visitor centers"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "early fall"
+  ],
+  "travel_time": "Flight to Inverness or Edinburgh, then drive north",
+  "nearby_attractions": [
+    "Loch Ness",
+    "Glen Coe",
+    "Isle of Skye",
+    "Eilean Donan Castle",
+    "Cairngorms",
+    "North Coast 500"
+  ],
+  "keywords": [
+    "road trip",
+    "mountains",
+    "lochs",
+    "wild",
+    "scenic drive",
+    "hiking"
+  ],
+  "latitude": 57.4778,
+  "longitude": -4.2247
+}

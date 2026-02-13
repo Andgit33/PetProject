@@ -1,0 +1,58 @@
+{
+  "name": "Abu Dhabi",
+  "location": "Abu Dhabi Emirate",
+  "state": null,
+  "country": "United Arab Emirates",
+  "description": "A modern Gulf capital with waterfront districts, cultural landmarks, and nearby desert routes. Abu Dhabi complements Dubai and Musandam itinerary planning.",
+  "activities": [
+    "city tours",
+    "museum visits",
+    "dining",
+    "beach relaxation",
+    "desert excursions",
+    "shopping",
+    "photography",
+    "waterfront walks"
+  ],
+  "scenery": [
+    "coastal skyline",
+    "desert edges",
+    "marinas",
+    "city boulevards",
+    "islands",
+    "modern architecture",
+    "sunset seafronts"
+  ],
+  "amenities": [
+    "luxury hotels",
+    "restaurants",
+    "public transport",
+    "tour operators",
+    "shopping centers",
+    "beach clubs"
+  ],
+  "best_season": [
+    "winter",
+    "spring",
+    "fall"
+  ],
+  "travel_time": "International flights to Abu Dhabi Airport",
+  "nearby_attractions": [
+    "Dubai",
+    "Musandam Peninsula",
+    "Louvre Abu Dhabi",
+    "Yas Island",
+    "Saadiyat",
+    "Al Ain"
+  ],
+  "keywords": [
+    "city",
+    "coastal",
+    "desert",
+    "luxury",
+    "culture",
+    "modern"
+  ],
+  "latitude": 24.4539,
+  "longitude": 54.3773
+}

@@ -179,7 +179,7 @@ def _render_filters() -> None:
     with col4:
         st.number_input("Top results", min_value=1, max_value=20, key="top_k")
     with col5:
-        st.number_input("Candidate pool", min_value=5, max_value=100, key="candidate_k")
+        st.number_input("Candidate pool", min_value=5, max_value=500, key="candidate_k")
     with col6:
         st.checkbox("Diversity rerank", key="diversity_mode")
 

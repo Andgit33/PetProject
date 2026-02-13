@@ -1,0 +1,57 @@
+{
+  "name": "Zion National Park",
+  "location": "Utah",
+  "state": "UT",
+  "country": "USA",
+  "description": "A canyon paradise with towering sandstone walls, river walks, and world-famous adventure hikes. Zion is ideal for active travelers seeking dramatic desert terrain.",
+  "activities": [
+    "hiking",
+    "canyoneering",
+    "rock climbing",
+    "river walking",
+    "photography",
+    "camping",
+    "wildlife watching",
+    "scenic drives"
+  ],
+  "scenery": [
+    "sandstone cliffs",
+    "slot canyons",
+    "river valleys",
+    "desert vegetation",
+    "plateaus",
+    "rock towers",
+    "sunset vistas"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "visitor center",
+    "shuttle buses",
+    "restaurants",
+    "gear rentals"
+  ],
+  "best_season": [
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Flight to Las Vegas, then drive to Springdale",
+  "nearby_attractions": [
+    "The Narrows",
+    "Angels Landing",
+    "Emerald Pools",
+    "Canyon Overlook",
+    "Bryce Canyon",
+    "Kolob Canyons"
+  ],
+  "keywords": [
+    "canyon",
+    "adventure",
+    "hiking",
+    "desert",
+    "national park",
+    "road trip"
+  ],
+  "latitude": 37.2982,
+  "longitude": -113.0263
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Gili Islands",
+  "location": "Lombok Strait",
+  "state": null,
+  "country": "Indonesia",
+  "description": "A trio of small islands between Bali and Lombok known for reefs, beaches, and car-free village life. The Gilis create easy multi-stop tropical itineraries.",
+  "activities": [
+    "snorkeling",
+    "scuba diving",
+    "beach relaxation",
+    "cycling",
+    "island hopping",
+    "sunset cruises",
+    "photography",
+    "swimming"
+  ],
+  "scenery": [
+    "reef waters",
+    "white-sand beaches",
+    "tropical coastlines",
+    "small-island views",
+    "sunset skies",
+    "clear lagoons",
+    "palm groves"
+  ],
+  "amenities": [
+    "beach resorts",
+    "guesthouses",
+    "restaurants",
+    "dive centers",
+    "boat transfers",
+    "tour operators"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Boat transfer from Bali or Lombok",
+  "nearby_attractions": [
+    "Lombok",
+    "Bali",
+    "Gili Trawangan",
+    "Gili Air",
+    "Gili Meno",
+    "Mount Rinjani"
+  ],
+  "keywords": [
+    "island",
+    "reef",
+    "snorkeling",
+    "beaches",
+    "tropical",
+    "relaxation"
+  ],
+  "latitude": -8.35,
+  "longitude": 116.033
+}

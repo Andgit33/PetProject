@@ -1,0 +1,57 @@
+{
+  "name": "Istanbul",
+  "location": "Marmara",
+  "state": null,
+  "country": "Turkey",
+  "description": "A transcontinental city where Byzantine and Ottoman heritage meets modern urban life. Istanbul offers grand mosques, bazaars, and Bosphorus views.",
+  "activities": [
+    "historical tours",
+    "market shopping",
+    "dining",
+    "boat cruises",
+    "museum visits",
+    "street photography",
+    "tea tasting",
+    "walking tours"
+  ],
+  "scenery": [
+    "mosques",
+    "historic districts",
+    "straits",
+    "waterfronts",
+    "bazaars",
+    "palaces",
+    "city hills"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "public transit",
+    "ferry network",
+    "guided tours",
+    "shopping areas"
+  ],
+  "best_season": [
+    "spring",
+    "fall"
+  ],
+  "travel_time": "International flights to Istanbul Airport",
+  "nearby_attractions": [
+    "Hagia Sophia",
+    "Blue Mosque",
+    "Grand Bazaar",
+    "Topkapi Palace",
+    "Bosphorus",
+    "Galata Tower"
+  ],
+  "keywords": [
+    "historic",
+    "city",
+    "culture",
+    "bazaars",
+    "architecture",
+    "waterfront"
+  ],
+  "latitude": 41.0082,
+  "longitude": 28.9784
+}

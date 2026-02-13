@@ -1,0 +1,58 @@
+{
+  "name": "Porto",
+  "location": "Norte",
+  "state": null,
+  "country": "Portugal",
+  "description": "A riverside city famous for port wine cellars, tiled architecture, and steep historic lanes. Porto combines old-world charm with a vibrant food scene.",
+  "activities": [
+    "river cruises",
+    "wine tasting",
+    "walking tours",
+    "dining",
+    "photography",
+    "market visits",
+    "museum visits",
+    "cafe hopping"
+  ],
+  "scenery": [
+    "riverfront quays",
+    "historic bridges",
+    "tile facades",
+    "hillside streets",
+    "cathedrals",
+    "cellar districts",
+    "sunset viewpoints"
+  ],
+  "amenities": [
+    "boutique hotels",
+    "restaurants",
+    "metro and trams",
+    "wine lodges",
+    "guided tours",
+    "cafes"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Direct flights to Porto Airport",
+  "nearby_attractions": [
+    "Ribeira",
+    "Dom Luis I Bridge",
+    "Livraria Lello",
+    "Clerigos Tower",
+    "Vila Nova de Gaia",
+    "Douro Valley"
+  ],
+  "keywords": [
+    "city",
+    "wine",
+    "riverfront",
+    "historic",
+    "food",
+    "culture"
+  ],
+  "latitude": 41.1579,
+  "longitude": -8.6291
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Isabela Galapagos",
+  "location": "Galapagos",
+  "state": null,
+  "country": "Ecuador",
+  "description": "The largest Galapagos island, featuring volcanic landscapes, marine wildlife, and rugged coastlines. Isabela complements San Cristobal and central Galapagos itineraries.",
+  "activities": [
+    "wildlife watching",
+    "snorkeling",
+    "boat tours",
+    "hiking",
+    "volcano treks",
+    "photography",
+    "kayaking",
+    "birdwatching"
+  ],
+  "scenery": [
+    "lava fields",
+    "volcanic peaks",
+    "coastal lagoons",
+    "beaches",
+    "marine reserves",
+    "rocky shores",
+    "island highlands"
+  ],
+  "amenities": [
+    "eco-lodges",
+    "guesthouses",
+    "restaurants",
+    "boat operators",
+    "guided tours",
+    "visitor facilities"
+  ],
+  "best_season": [
+    "dry season",
+    "warm season"
+  ],
+  "travel_time": "Flights and boat transfers via Galapagos gateways",
+  "nearby_attractions": [
+    "Galapagos Islands",
+    "San Cristobal Galapagos",
+    "Sierra Negra",
+    "Tintoreras",
+    "Puerto Villamil",
+    "Los Tuneles"
+  ],
+  "keywords": [
+    "island",
+    "wildlife",
+    "volcanic",
+    "snorkeling",
+    "nature",
+    "adventure"
+  ],
+  "latitude": -0.96,
+  "longitude": -91.1
+}

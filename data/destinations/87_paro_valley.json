@@ -1,0 +1,57 @@
+{
+  "name": "Paro Valley",
+  "location": "Paro",
+  "state": null,
+  "country": "Bhutan",
+  "description": "A Himalayan valley of monasteries, pine forests, and traditional Bhutanese architecture. Paro is a peaceful destination for culture and mountain hiking.",
+  "activities": [
+    "monastery hikes",
+    "cultural tours",
+    "photography",
+    "nature walks",
+    "museum visits",
+    "birdwatching",
+    "meditation retreats",
+    "local cuisine"
+  ],
+  "scenery": [
+    "mountain valleys",
+    "pine forests",
+    "fortress monasteries",
+    "rivers",
+    "terraced fields",
+    "himalayan peaks",
+    "traditional villages"
+  ],
+  "amenities": [
+    "boutique lodges",
+    "hotels",
+    "local restaurants",
+    "guided tours",
+    "wellness centers",
+    "transport services"
+  ],
+  "best_season": [
+    "spring",
+    "fall"
+  ],
+  "travel_time": "International flight to Paro Airport via regional hubs",
+  "nearby_attractions": [
+    "Tiger Nest Monastery",
+    "Rinpung Dzong",
+    "National Museum",
+    "Chele La Pass",
+    "Paro Town",
+    "Dochula Pass"
+  ],
+  "keywords": [
+    "himalaya",
+    "culture",
+    "spiritual",
+    "mountains",
+    "hiking",
+    "peaceful"
+  ],
+  "latitude": 27.4305,
+  "longitude": 89.4133
+}

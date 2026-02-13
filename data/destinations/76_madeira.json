@@ -1,0 +1,58 @@
+{
+  "name": "Madeira",
+  "location": "Madeira Archipelago",
+  "state": null,
+  "country": "Portugal",
+  "description": "An Atlantic island of steep green mountains, sea cliffs, and famous levada trails. Madeira is excellent for mild-weather hiking and ocean viewpoints.",
+  "activities": [
+    "hiking",
+    "levada walks",
+    "whale watching",
+    "cable car rides",
+    "swimming",
+    "photography",
+    "botanical garden visits",
+    "scenic drives"
+  ],
+  "scenery": [
+    "sea cliffs",
+    "lush mountains",
+    "terraced hillsides",
+    "ocean viewpoints",
+    "forests",
+    "waterfalls",
+    "coastal villages"
+  ],
+  "amenities": [
+    "resorts",
+    "hotels",
+    "restaurants",
+    "car rentals",
+    "tour operators",
+    "visitor centers"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Direct flights to Madeira Cristiano Ronaldo Airport",
+  "nearby_attractions": [
+    "Funchal",
+    "Pico do Arieiro",
+    "Cabo Girao",
+    "Laurisilva Forest",
+    "Porto Moniz",
+    "Santana"
+  ],
+  "keywords": [
+    "island",
+    "hiking",
+    "cliffs",
+    "nature",
+    "scenic drive",
+    "atlantic"
+  ],
+  "latitude": 32.6669,
+  "longitude": -16.9241
+}

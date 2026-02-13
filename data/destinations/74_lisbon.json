@@ -1,0 +1,58 @@
+{
+  "name": "Lisbon",
+  "location": "Lisbon District",
+  "state": null,
+  "country": "Portugal",
+  "description": "A sunny Atlantic capital known for colorful neighborhoods, tram-lined hills, and historic viewpoints. Lisbon offers great food, culture, and day-trip options.",
+  "activities": [
+    "walking tours",
+    "tram rides",
+    "dining",
+    "fado shows",
+    "museum visits",
+    "riverfront strolls",
+    "shopping",
+    "photography"
+  ],
+  "scenery": [
+    "hillside streets",
+    "riverfront",
+    "historic trams",
+    "tile facades",
+    "viewpoints",
+    "coastal light",
+    "urban plazas"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "metro and trams",
+    "cafes",
+    "museums",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Direct flights to Lisbon Humberto Delgado Airport",
+  "nearby_attractions": [
+    "Alfama",
+    "Belem Tower",
+    "Jeronimos Monastery",
+    "Bairro Alto",
+    "Sintra",
+    "Cascais"
+  ],
+  "keywords": [
+    "city",
+    "coastal",
+    "culture",
+    "food",
+    "historic",
+    "walkable"
+  ],
+  "latitude": 38.7223,
+  "longitude": -9.1393
+}

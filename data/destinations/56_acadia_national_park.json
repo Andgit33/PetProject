@@ -1,0 +1,57 @@
+{
+  "name": "Acadia National Park",
+  "location": "Maine",
+  "state": "ME",
+  "country": "USA",
+  "description": "A coastal park where granite peaks meet the Atlantic Ocean, featuring scenic carriage roads, lighthouses, and forested trails. Acadia offers a classic New England escape.",
+  "activities": [
+    "hiking",
+    "cycling",
+    "kayaking",
+    "wildlife watching",
+    "photography",
+    "scenic drives",
+    "camping",
+    "sunrise viewing"
+  ],
+  "scenery": [
+    "rocky coastline",
+    "granite mountains",
+    "pine forests",
+    "islands",
+    "ocean cliffs",
+    "lakes",
+    "lighthouses"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "visitor centers",
+    "bike rentals",
+    "restaurants",
+    "guided tours"
+  ],
+  "best_season": [
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flight to Bangor, then drive to Mount Desert Island",
+  "nearby_attractions": [
+    "Cadillac Mountain",
+    "Jordan Pond",
+    "Sand Beach",
+    "Bass Harbor Head Light",
+    "Bar Harbor",
+    "Park Loop Road"
+  ],
+  "keywords": [
+    "coastal",
+    "national park",
+    "new england",
+    "hiking",
+    "ocean views",
+    "road trip"
+  ],
+  "latitude": 44.3386,
+  "longitude": -68.2733
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Lake Tahoe",
+  "location": "California/Nevada",
+  "state": "CA/NV",
+  "country": "USA",
+  "description": "A deep alpine lake framed by mountains, offering year-round adventure from beaches and boating to skiing and snowboarding. Tahoe is a versatile four-season destination.",
+  "activities": [
+    "skiing",
+    "snowboarding",
+    "boating",
+    "hiking",
+    "kayaking",
+    "mountain biking",
+    "beach relaxation",
+    "photography"
+  ],
+  "scenery": [
+    "alpine lake",
+    "mountain ridges",
+    "pine forests",
+    "snowy slopes",
+    "granite shores",
+    "sunset views",
+    "beaches"
+  ],
+  "amenities": [
+    "resorts",
+    "hotels",
+    "restaurants",
+    "ski lifts",
+    "marinas",
+    "gear rentals"
+  ],
+  "best_season": [
+    "summer",
+    "winter"
+  ],
+  "travel_time": "Flight to Reno or Sacramento, then drive to the lake",
+  "nearby_attractions": [
+    "Emerald Bay",
+    "Heavenly Resort",
+    "Sand Harbor",
+    "Northstar",
+    "Truckee",
+    "Desolation Wilderness"
+  ],
+  "keywords": [
+    "lake",
+    "alpine",
+    "skiing",
+    "beaches",
+    "outdoor",
+    "year round"
+  ],
+  "latitude": 39.0968,
+  "longitude": -120.0324
+}

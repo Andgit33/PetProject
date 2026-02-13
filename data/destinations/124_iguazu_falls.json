@@ -1,0 +1,58 @@
+{
+  "name": "Iguazu Falls",
+  "location": "Parana/Misiones",
+  "state": "PR",
+  "country": "Brazil",
+  "description": "A vast waterfall system on the Brazil-Argentina border, surrounded by subtropical rainforest. Iguazu adds a dramatic nature stop to South America itineraries.",
+  "activities": [
+    "waterfall viewing",
+    "jungle walks",
+    "boat rides",
+    "wildlife watching",
+    "photography",
+    "birdwatching",
+    "guided tours",
+    "scenic viewpoints"
+  ],
+  "scenery": [
+    "waterfalls",
+    "rainforest",
+    "river gorges",
+    "misty cliffs",
+    "jungle trails",
+    "panoramic viewpoints",
+    "subtropical vegetation"
+  ],
+  "amenities": [
+    "hotels",
+    "lodges",
+    "restaurants",
+    "park transport",
+    "guided tours",
+    "visitor centers"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flights to Foz do Iguacu with regional connections",
+  "nearby_attractions": [
+    "Iguazu National Park",
+    "Devils Throat",
+    "Foz do Iguacu",
+    "Sao Paulo",
+    "Paraty",
+    "Puerto Iguazu"
+  ],
+  "keywords": [
+    "waterfalls",
+    "rainforest",
+    "nature",
+    "iconic",
+    "adventure",
+    "photography"
+  ],
+  "latitude": -25.6953,
+  "longitude": -54.4367
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Taipei",
+  "location": "Northern Taiwan",
+  "state": null,
+  "country": "Taiwan",
+  "description": "A dynamic city known for night markets, mountain views, and a modern transit system. Taipei blends cultural heritage with excellent food and easy nature access.",
+  "activities": [
+    "night market tours",
+    "temple visits",
+    "hiking",
+    "museum visits",
+    "dining",
+    "tea house visits",
+    "shopping",
+    "photography"
+  ],
+  "scenery": [
+    "urban skyline",
+    "mountain backdrops",
+    "riverside parks",
+    "historic temples",
+    "city streets",
+    "forest trails",
+    "viewpoints"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "metro network",
+    "night markets",
+    "museums",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "fall",
+    "winter"
+  ],
+  "travel_time": "International flights to Taoyuan Airport",
+  "nearby_attractions": [
+    "Taipei 101",
+    "Shilin Night Market",
+    "National Palace Museum",
+    "Jiufen",
+    "Yangmingshan",
+    "Elephant Mountain"
+  ],
+  "keywords": [
+    "city",
+    "food",
+    "night markets",
+    "culture",
+    "hiking",
+    "modern"
+  ],
+  "latitude": 25.033,
+  "longitude": 121.5654
+}

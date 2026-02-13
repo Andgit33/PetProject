@@ -1,0 +1,58 @@
+{
+  "name": "Budapest",
+  "location": "Central Hungary",
+  "state": null,
+  "country": "Hungary",
+  "description": "A Danube-side capital known for thermal baths, hilltop panoramas, and grand architecture. Budapest offers a rich blend of history and nightlife.",
+  "activities": [
+    "thermal baths",
+    "river cruises",
+    "historic tours",
+    "dining",
+    "ruin bar visits",
+    "walking tours",
+    "photography",
+    "museum visits"
+  ],
+  "scenery": [
+    "riverfront",
+    "parliament skyline",
+    "bridges",
+    "castle hill",
+    "historic boulevards",
+    "city panoramas",
+    "spa architecture"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "metro and trams",
+    "bath complexes",
+    "guided tours",
+    "cafes"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Direct flights to Budapest Ferenc Liszt Airport",
+  "nearby_attractions": [
+    "Buda Castle",
+    "Parliament",
+    "Fishermans Bastion",
+    "Sz\u00e9chenyi Baths",
+    "Chain Bridge",
+    "Heroes Square"
+  ],
+  "keywords": [
+    "city",
+    "thermal baths",
+    "history",
+    "river",
+    "architecture",
+    "culture"
+  ],
+  "latitude": 47.4979,
+  "longitude": 19.0402
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Auckland",
+  "location": "North Island",
+  "state": null,
+  "country": "New Zealand",
+  "description": "New Zealand's largest city, surrounded by harbors and volcanic cones. Auckland works as a strong starting point for multi-stop North and South Island routes.",
+  "activities": [
+    "city exploration",
+    "harbor cruises",
+    "hiking",
+    "wine tasting",
+    "coastal drives",
+    "museum visits",
+    "dining",
+    "photography"
+  ],
+  "scenery": [
+    "harborfronts",
+    "volcanic hills",
+    "islands",
+    "beaches",
+    "urban parks",
+    "coastal roads",
+    "city skyline"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "ferry services",
+    "car rentals",
+    "public transport",
+    "tour operators"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "International flights to Auckland Airport",
+  "nearby_attractions": [
+    "Waiheke Island",
+    "Bay of Islands",
+    "Coromandel",
+    "Hobbiton",
+    "Rotorua",
+    "Wellington"
+  ],
+  "keywords": [
+    "city",
+    "coastal",
+    "road trip",
+    "islands",
+    "culture",
+    "gateway"
+  ],
+  "latitude": -36.8485,
+  "longitude": 174.7633
+}

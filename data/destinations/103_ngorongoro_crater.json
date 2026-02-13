@@ -1,0 +1,57 @@
+{
+  "name": "Ngorongoro Crater",
+  "location": "Arusha Region",
+  "state": null,
+  "country": "Tanzania",
+  "description": "A UNESCO-listed volcanic caldera with dense wildlife populations and sweeping highland views. Ngorongoro pairs naturally with Serengeti safari circuits.",
+  "activities": [
+    "game drives",
+    "wildlife safaris",
+    "photography",
+    "birdwatching",
+    "guided tours",
+    "cultural village visits",
+    "sunrise drives",
+    "nature walks"
+  ],
+  "scenery": [
+    "volcanic crater",
+    "savannah floor",
+    "highland forests",
+    "lakes",
+    "grasslands",
+    "wildlife plains",
+    "sunset skies"
+  ],
+  "amenities": [
+    "safari lodges",
+    "tented camps",
+    "guided safaris",
+    "all-inclusive dining",
+    "4x4 transport",
+    "park services"
+  ],
+  "best_season": [
+    "dry season",
+    "green season"
+  ],
+  "travel_time": "Flight to Kilimanjaro or Arusha, then overland safari transfer",
+  "nearby_attractions": [
+    "Serengeti National Park",
+    "Olduvai Gorge",
+    "Lake Manyara",
+    "Tarangire",
+    "Karatu",
+    "Arusha"
+  ],
+  "keywords": [
+    "safari",
+    "wildlife",
+    "crater",
+    "adventure",
+    "nature",
+    "photography"
+  ],
+  "latitude": -3.1619,
+  "longitude": 35.5877
+}

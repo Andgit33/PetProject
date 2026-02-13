@@ -1,0 +1,57 @@
+{
+  "name": "Manuel Antonio",
+  "location": "Puntarenas Province",
+  "state": null,
+  "country": "Costa Rica",
+  "description": "A compact coastal park known for rainforest trails, wildlife, and scenic beaches. Manuel Antonio complements inland Costa Rica stops for mixed jungle-and-coast itineraries.",
+  "activities": [
+    "wildlife watching",
+    "beach relaxation",
+    "hiking",
+    "snorkeling",
+    "kayaking",
+    "photography",
+    "surfing",
+    "zip lining"
+  ],
+  "scenery": [
+    "rainforest coast",
+    "beaches",
+    "jungle trails",
+    "cliff viewpoints",
+    "bays",
+    "tropical forests",
+    "ocean sunsets"
+  ],
+  "amenities": [
+    "beach hotels",
+    "eco-lodges",
+    "restaurants",
+    "tour operators",
+    "guided tours",
+    "transport services"
+  ],
+  "best_season": [
+    "dry season",
+    "green season"
+  ],
+  "travel_time": "Drive from San Jose or domestic transfer to Quepos",
+  "nearby_attractions": [
+    "Manuel Antonio National Park",
+    "Arenal Volcano",
+    "Monteverde Cloud Forest",
+    "Marina Pez Vela",
+    "Nauyaca Falls",
+    "Dominical"
+  ],
+  "keywords": [
+    "rainforest",
+    "beach",
+    "wildlife",
+    "adventure",
+    "tropical",
+    "nature"
+  ],
+  "latitude": 9.411,
+  "longitude": -84.1548
+}

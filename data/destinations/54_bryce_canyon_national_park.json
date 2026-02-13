@@ -1,0 +1,58 @@
+{
+  "name": "Bryce Canyon National Park",
+  "location": "Utah",
+  "state": "UT",
+  "country": "USA",
+  "description": "Known for surreal hoodoo formations and amphitheater viewpoints, Bryce Canyon is a high-elevation red rock landscape with clear skies and dramatic trails.",
+  "activities": [
+    "hiking",
+    "viewpoint tours",
+    "horseback riding",
+    "stargazing",
+    "photography",
+    "snowshoeing",
+    "camping",
+    "scenic drives"
+  ],
+  "scenery": [
+    "hoodoos",
+    "red rock amphitheaters",
+    "pine forests",
+    "plateaus",
+    "sunrise viewpoints",
+    "canyon rims",
+    "desert skies"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "visitor center",
+    "shuttle buses",
+    "restaurants",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flight to Las Vegas or Salt Lake City, then drive",
+  "nearby_attractions": [
+    "Sunrise Point",
+    "Sunset Point",
+    "Navajo Loop",
+    "Inspiration Point",
+    "Zion National Park",
+    "Capitol Reef"
+  ],
+  "keywords": [
+    "hoodoos",
+    "red rocks",
+    "national park",
+    "stargazing",
+    "hiking",
+    "scenic drive"
+  ],
+  "latitude": 37.593,
+  "longitude": -112.1871
+}

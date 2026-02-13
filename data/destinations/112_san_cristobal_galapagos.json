@@ -1,0 +1,57 @@
+{
+  "name": "San Cristobal Galapagos",
+  "location": "Galapagos",
+  "state": null,
+  "country": "Ecuador",
+  "description": "A wildlife-rich Galapagos island with sea lions, volcanic highlands, and clear bays. San Cristobal complements broader Galapagos itineraries centered on nature and marine life.",
+  "activities": [
+    "wildlife watching",
+    "snorkeling",
+    "boat tours",
+    "hiking",
+    "beach relaxation",
+    "photography",
+    "island excursions",
+    "birdwatching"
+  ],
+  "scenery": [
+    "volcanic coastlines",
+    "clear bays",
+    "lava landscapes",
+    "beaches",
+    "marine reserves",
+    "ocean cliffs",
+    "island highlands"
+  ],
+  "amenities": [
+    "eco-lodges",
+    "guesthouses",
+    "restaurants",
+    "boat operators",
+    "guided tours",
+    "visitor centers"
+  ],
+  "best_season": [
+    "dry season",
+    "warm season"
+  ],
+  "travel_time": "Flights from mainland Ecuador via Galapagos routes",
+  "nearby_attractions": [
+    "Galapagos Islands",
+    "Kicker Rock",
+    "Puerto Baquerizo Moreno",
+    "Isla Lobos",
+    "Interpretation Center",
+    "La Loberia"
+  ],
+  "keywords": [
+    "island",
+    "wildlife",
+    "snorkeling",
+    "volcanic",
+    "nature",
+    "adventure"
+  ],
+  "latitude": -0.9021,
+  "longitude": -89.6107
+}

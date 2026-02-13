@@ -1,0 +1,58 @@
+{
+  "name": "Alice Springs",
+  "location": "Northern Territory",
+  "state": "NT",
+  "country": "Australia",
+  "description": "A central Australian outback town and key base for red desert road trips. Alice Springs connects travelers to dramatic landscapes and Aboriginal cultural sites.",
+  "activities": [
+    "road tripping",
+    "desert hikes",
+    "stargazing",
+    "cultural tours",
+    "4x4 adventures",
+    "photography",
+    "camel rides",
+    "camping"
+  ],
+  "scenery": [
+    "red desert plains",
+    "rock ranges",
+    "outback skies",
+    "gorges",
+    "desert vegetation",
+    "sunset horizons",
+    "open roads"
+  ],
+  "amenities": [
+    "hotels",
+    "motels",
+    "campgrounds",
+    "restaurants",
+    "tour operators",
+    "visitor center"
+  ],
+  "best_season": [
+    "winter",
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Flight to Alice Springs or overland outback drive",
+  "nearby_attractions": [
+    "Uluru",
+    "Kings Canyon",
+    "West MacDonnell Ranges",
+    "Simpsons Gap",
+    "Ormiston Gorge",
+    "Standley Chasm"
+  ],
+  "keywords": [
+    "outback",
+    "desert",
+    "road trip",
+    "adventure",
+    "stargazing",
+    "landscapes"
+  ],
+  "latitude": -23.698,
+  "longitude": 133.8807
+}

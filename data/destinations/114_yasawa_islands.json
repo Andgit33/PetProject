@@ -1,0 +1,57 @@
+{
+  "name": "Yasawa Islands",
+  "location": "Western Division",
+  "state": null,
+  "country": "Fiji",
+  "description": "A chain of tropical islands with coral reefs, clear lagoons, and laid-back beach resorts. Yasawa itineraries pair naturally with Nadi and Mamanuca departures.",
+  "activities": [
+    "snorkeling",
+    "scuba diving",
+    "island hopping",
+    "beach relaxation",
+    "kayaking",
+    "sailing",
+    "sunset cruises",
+    "photography"
+  ],
+  "scenery": [
+    "turquoise lagoons",
+    "reef edges",
+    "white-sand beaches",
+    "palm islands",
+    "volcanic ridges",
+    "sunset horizons",
+    "clear waters"
+  ],
+  "amenities": [
+    "island resorts",
+    "guesthouses",
+    "boat transfers",
+    "dive centers",
+    "restaurants",
+    "tour operators"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Boat or seaplane transfer from Nadi",
+  "nearby_attractions": [
+    "Nadi",
+    "Mamanuca Islands",
+    "Blue Lagoon",
+    "Nacula",
+    "Sawa-i-Lau Caves",
+    "Denarau Marina"
+  ],
+  "keywords": [
+    "island",
+    "reef",
+    "snorkeling",
+    "beaches",
+    "tropical",
+    "relaxation"
+  ],
+  "latitude": -16.9452,
+  "longitude": 177.3524
+}

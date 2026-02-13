@@ -15,7 +15,7 @@ class SearchFilters:
 class SearchRequest:
     query_text: str
     top_k: int = 5
-    candidate_k: int = 50
+    candidate_k: int = 124
     weights: Dict[str, float] = field(default_factory=lambda: MATCH_WEIGHTS.copy())
     filters: SearchFilters = field(default_factory=SearchFilters)
     diversity_mode: bool = False

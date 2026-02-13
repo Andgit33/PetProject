@@ -1,0 +1,58 @@
+{
+  "name": "Paraty",
+  "location": "Costa Verde",
+  "state": "RJ",
+  "country": "Brazil",
+  "description": "A colonial coastal town between Rio and Sao Paulo, surrounded by rainforest and island-dotted bays. Paraty is ideal for scenic roadtrip stopovers.",
+  "activities": [
+    "historical walks",
+    "boat tours",
+    "beach relaxation",
+    "hiking",
+    "kayaking",
+    "photography",
+    "dining",
+    "cultural visits"
+  ],
+  "scenery": [
+    "colonial streets",
+    "rainforest coast",
+    "island bays",
+    "mountain backdrop",
+    "cobblestone lanes",
+    "harbor views",
+    "waterfront sunsets"
+  ],
+  "amenities": [
+    "boutique hotels",
+    "guesthouses",
+    "restaurants",
+    "tour operators",
+    "boat services",
+    "car rentals"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Scenic coastal drive from Rio or Sao Paulo",
+  "nearby_attractions": [
+    "Rio de Janeiro",
+    "Sao Paulo",
+    "Ilha Grande",
+    "Trindade Beach",
+    "Paraty Historic Center",
+    "Serra da Bocaina"
+  ],
+  "keywords": [
+    "coastal",
+    "historic",
+    "road trip",
+    "beaches",
+    "culture",
+    "rainforest"
+  ],
+  "latitude": -23.2206,
+  "longitude": -44.7179
+}

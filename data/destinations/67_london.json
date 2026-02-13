@@ -1,0 +1,58 @@
+{
+  "name": "London",
+  "location": "England",
+  "state": null,
+  "country": "United Kingdom",
+  "description": "A major world capital combining royal heritage, museums, theater, and diverse neighborhoods. London is ideal for culture-rich city itineraries.",
+  "activities": [
+    "museum visits",
+    "theater",
+    "historic tours",
+    "shopping",
+    "dining",
+    "river cruises",
+    "park walks",
+    "photography"
+  ],
+  "scenery": [
+    "historic landmarks",
+    "riverfronts",
+    "urban parks",
+    "palaces",
+    "bridges",
+    "city streets",
+    "modern skyline"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "underground transit",
+    "theaters",
+    "museums",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "International flights to Heathrow or Gatwick",
+  "nearby_attractions": [
+    "Tower Bridge",
+    "British Museum",
+    "Buckingham Palace",
+    "Westminster Abbey",
+    "Hyde Park",
+    "Camden Market"
+  ],
+  "keywords": [
+    "city",
+    "culture",
+    "history",
+    "museums",
+    "theater",
+    "landmarks"
+  ],
+  "latitude": 51.5074,
+  "longitude": -0.1278
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Hokkaido",
+  "location": "Northern Japan",
+  "state": null,
+  "country": "Japan",
+  "description": "Japan's northern island known for powder snow, flower fields, hot springs, and expansive national parks. Hokkaido is ideal for both winter and summer adventures.",
+  "activities": [
+    "skiing",
+    "snowboarding",
+    "onsen bathing",
+    "hiking",
+    "road tripping",
+    "food tours",
+    "wildlife watching",
+    "photography"
+  ],
+  "scenery": [
+    "snowy mountains",
+    "flower fields",
+    "volcanic lakes",
+    "forests",
+    "coastlines",
+    "hot springs",
+    "wide-open plains"
+  ],
+  "amenities": [
+    "ski resorts",
+    "hotels",
+    "ryokan inns",
+    "restaurants",
+    "rail transport",
+    "car rentals"
+  ],
+  "best_season": [
+    "winter",
+    "summer"
+  ],
+  "travel_time": "Flight to Sapporo New Chitose Airport",
+  "nearby_attractions": [
+    "Niseko",
+    "Furano",
+    "Shiretoko",
+    "Noboribetsu",
+    "Otaru",
+    "Daisetsuzan National Park"
+  ],
+  "keywords": [
+    "island",
+    "snow",
+    "onsen",
+    "nature",
+    "road trip",
+    "seasonal"
+  ],
+  "latitude": 43.0618,
+  "longitude": 141.3545
+}

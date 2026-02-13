@@ -17,7 +17,7 @@ pip install -r requirements.txt
 
 ## 2. Build the Index (Optional)
 
-The project comes with **50 pre-loaded destinations** from around the world. **The index builds automatically on first use** when you run the Streamlit app, so you can skip this step if you're using the web UI.
+The project comes with **124 pre-loaded destinations** from around the world. **The index builds automatically on first use** when you run the Streamlit app, so you can skip this step if you're using the web UI.
 
 However, you can also build it manually:
 
@@ -30,7 +30,7 @@ python build_index.py
 ```
 
 This will:
-- Load all 50 JSON files from `data/destinations/`
+- Load all 124 JSON files from `data/destinations/`
 - Generate embeddings for each destination across 4 dimensions
 - Create FAISS indices for fast similarity search
 - Save everything to `data/derived/index/`

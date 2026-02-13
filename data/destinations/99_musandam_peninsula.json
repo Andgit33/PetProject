@@ -1,0 +1,58 @@
+{
+  "name": "Musandam Peninsula",
+  "location": "Musandam",
+  "state": null,
+  "country": "Oman",
+  "description": "A rugged peninsula often called the Norway of Arabia, with steep fjord-like inlets and clear waters. Musandam is ideal for dhow cruises and coastal exploration.",
+  "activities": [
+    "dhow cruises",
+    "snorkeling",
+    "kayaking",
+    "mountain drives",
+    "dolphin watching",
+    "beach relaxation",
+    "photography",
+    "hiking"
+  ],
+  "scenery": [
+    "fjord-like inlets",
+    "rocky mountains",
+    "clear seas",
+    "coastal cliffs",
+    "remote beaches",
+    "desert coastlines",
+    "sunset waters"
+  ],
+  "amenities": [
+    "beach resorts",
+    "hotels",
+    "boat operators",
+    "restaurants",
+    "tour guides",
+    "transport services"
+  ],
+  "best_season": [
+    "winter",
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Drive from Dubai to Khasab or regional flight",
+  "nearby_attractions": [
+    "Khasab",
+    "Telegraph Island",
+    "Jebel Harim",
+    "Khor Ash Sham",
+    "Bukha Fort",
+    "Lima Village"
+  ],
+  "keywords": [
+    "coastal",
+    "fjord",
+    "boat tours",
+    "snorkeling",
+    "mountains",
+    "scenic"
+  ],
+  "latitude": 26.1799,
+  "longitude": 56.2477
+}

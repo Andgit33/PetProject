@@ -1,0 +1,57 @@
+{
+  "name": "Arenal Volcano",
+  "location": "Alajuela Province",
+  "state": null,
+  "country": "Costa Rica",
+  "description": "A classic Costa Rican adventure hub featuring rainforest trails, hot springs, and volcano views. Arenal is ideal for active eco-travel itineraries.",
+  "activities": [
+    "hiking",
+    "zip lining",
+    "hot spring bathing",
+    "wildlife watching",
+    "rafting",
+    "birdwatching",
+    "kayaking",
+    "photography"
+  ],
+  "scenery": [
+    "volcano cone",
+    "rainforests",
+    "lakes",
+    "waterfalls",
+    "misty hills",
+    "hot springs",
+    "lush valleys"
+  ],
+  "amenities": [
+    "eco-lodges",
+    "hotels",
+    "restaurants",
+    "guided tours",
+    "hot spring resorts",
+    "adventure operators"
+  ],
+  "best_season": [
+    "dry season",
+    "green season"
+  ],
+  "travel_time": "Flight to San Jose, then drive to La Fortuna",
+  "nearby_attractions": [
+    "La Fortuna Waterfall",
+    "Arenal Lake",
+    "Mistico Bridges",
+    "Tabacon Hot Springs",
+    "Arenal National Park",
+    "Rio Celeste"
+  ],
+  "keywords": [
+    "volcano",
+    "rainforest",
+    "adventure",
+    "hot springs",
+    "wildlife",
+    "eco travel"
+  ],
+  "latitude": 10.4631,
+  "longitude": -84.7036
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Victoria Falls",
+  "location": "Matabeleland North",
+  "state": null,
+  "country": "Zimbabwe",
+  "description": "One of the world's largest waterfalls, where the Zambezi plunges into a dramatic gorge. Victoria Falls pairs natural spectacle with adventure activities.",
+  "activities": [
+    "waterfall viewing",
+    "helicopter flights",
+    "river cruises",
+    "whitewater rafting",
+    "bungee jumping",
+    "wildlife safaris",
+    "photography",
+    "walking tours"
+  ],
+  "scenery": [
+    "waterfall curtain",
+    "river gorges",
+    "rainbow mist",
+    "savannah landscapes",
+    "river islands",
+    "sunset skies",
+    "forest trails"
+  ],
+  "amenities": [
+    "hotels",
+    "safari lodges",
+    "restaurants",
+    "guided tours",
+    "adventure operators",
+    "airport transfers"
+  ],
+  "best_season": [
+    "dry season",
+    "high water season"
+  ],
+  "travel_time": "Flights to Victoria Falls Airport",
+  "nearby_attractions": [
+    "Victoria Falls Bridge",
+    "Zambezi River",
+    "Mosi-oa-Tunya",
+    "Devils Pool",
+    "Hwange National Park",
+    "Livingstone"
+  ],
+  "keywords": [
+    "waterfall",
+    "adventure",
+    "safari",
+    "iconic",
+    "nature",
+    "river"
+  ],
+  "latitude": -17.9243,
+  "longitude": 25.856
+}

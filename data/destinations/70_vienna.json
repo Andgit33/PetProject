@@ -1,0 +1,58 @@
+{
+  "name": "Vienna",
+  "location": "Vienna",
+  "state": null,
+  "country": "Austria",
+  "description": "An elegant capital famed for imperial palaces, classical music heritage, and cafe culture. Vienna blends grand architecture with modern livability.",
+  "activities": [
+    "palace tours",
+    "museum visits",
+    "concerts",
+    "cafe culture",
+    "walking tours",
+    "dining",
+    "shopping",
+    "park walks"
+  ],
+  "scenery": [
+    "imperial architecture",
+    "boulevards",
+    "historic squares",
+    "palace gardens",
+    "river canal",
+    "urban parks",
+    "city skyline"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "public transport",
+    "museums",
+    "concert halls",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "winter holidays"
+  ],
+  "travel_time": "Direct flights to Vienna International Airport",
+  "nearby_attractions": [
+    "Schonbrunn Palace",
+    "Hofburg",
+    "St Stephens Cathedral",
+    "Belvedere",
+    "Prater",
+    "Naschmarkt"
+  ],
+  "keywords": [
+    "city",
+    "music",
+    "culture",
+    "historic",
+    "architecture",
+    "cafes"
+  ],
+  "latitude": 48.2082,
+  "longitude": 16.3738
+}

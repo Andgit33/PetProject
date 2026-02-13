@@ -1,0 +1,58 @@
+{
+  "name": "Yosemite National Park",
+  "location": "Sierra Nevada",
+  "state": "CA",
+  "country": "USA",
+  "description": "A granite-carved valley famed for towering cliffs, giant sequoias, and seasonal waterfalls. Yosemite is one of the most iconic outdoor destinations in North America.",
+  "activities": [
+    "hiking",
+    "rock climbing",
+    "waterfall viewing",
+    "wildlife watching",
+    "camping",
+    "stargazing",
+    "photography",
+    "scenic drives"
+  ],
+  "scenery": [
+    "granite cliffs",
+    "waterfalls",
+    "meadows",
+    "forests",
+    "mountain valleys",
+    "rivers",
+    "sequoia groves"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "visitor centers",
+    "shuttle buses",
+    "restaurants",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flight to Fresno or San Francisco, then scenic drive",
+  "nearby_attractions": [
+    "El Capitan",
+    "Half Dome",
+    "Yosemite Falls",
+    "Glacier Point",
+    "Mariposa Grove",
+    "Tioga Pass"
+  ],
+  "keywords": [
+    "national park",
+    "granite cliffs",
+    "waterfalls",
+    "hiking",
+    "road trip",
+    "photography"
+  ],
+  "latitude": 37.7433,
+  "longitude": -119.5758
+}

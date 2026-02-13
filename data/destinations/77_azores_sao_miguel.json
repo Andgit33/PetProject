@@ -1,0 +1,58 @@
+{
+  "name": "Azores Sao Miguel",
+  "location": "Azores",
+  "state": null,
+  "country": "Portugal",
+  "description": "A volcanic Atlantic island with crater lakes, hot springs, and lush pastures. Sao Miguel is a top destination for nature-focused island road trips.",
+  "activities": [
+    "road tripping",
+    "hiking",
+    "hot spring bathing",
+    "whale watching",
+    "kayaking",
+    "photography",
+    "canyoning",
+    "dining"
+  ],
+  "scenery": [
+    "crater lakes",
+    "volcanic landscapes",
+    "green hills",
+    "coastal cliffs",
+    "hot springs",
+    "waterfalls",
+    "ocean panoramas"
+  ],
+  "amenities": [
+    "hotels",
+    "guesthouses",
+    "restaurants",
+    "car rentals",
+    "tour operators",
+    "thermal spas"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "early fall"
+  ],
+  "travel_time": "Flights to Ponta Delgada with European connections",
+  "nearby_attractions": [
+    "Sete Cidades",
+    "Lagoa do Fogo",
+    "Furnas",
+    "Terra Nostra",
+    "Ponta Delgada",
+    "Ribeira dos Caldeiroes"
+  ],
+  "keywords": [
+    "volcanic",
+    "island",
+    "nature",
+    "hot springs",
+    "road trip",
+    "hiking"
+  ],
+  "latitude": 37.7412,
+  "longitude": -25.6756
+}

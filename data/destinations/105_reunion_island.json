@@ -1,0 +1,58 @@
+{
+  "name": "Reunion Island",
+  "location": "Indian Ocean",
+  "state": null,
+  "country": "France",
+  "description": "A volcanic island with rugged cirques, black-sand coasts, and mountain roads. Reunion is a strong hiking and scenic-driving complement to Mauritius.",
+  "activities": [
+    "hiking",
+    "scenic drives",
+    "volcano tours",
+    "beach relaxation",
+    "paragliding",
+    "canyoning",
+    "photography",
+    "local cuisine"
+  ],
+  "scenery": [
+    "volcanic peaks",
+    "caldera valleys",
+    "waterfalls",
+    "coastal cliffs",
+    "beaches",
+    "lush forests",
+    "ocean panoramas"
+  ],
+  "amenities": [
+    "hotels",
+    "guesthouses",
+    "restaurants",
+    "car rentals",
+    "tour operators",
+    "mountain huts"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Flights to Saint-Denis with regional connections",
+  "nearby_attractions": [
+    "Piton de la Fournaise",
+    "Cirque de Mafate",
+    "Cilaos",
+    "Saint-Gilles",
+    "Mauritius",
+    "Lava Route"
+  ],
+  "keywords": [
+    "island",
+    "volcanic",
+    "hiking",
+    "scenic drive",
+    "adventure",
+    "indian ocean"
+  ],
+  "latitude": -21.1151,
+  "longitude": 55.5364
+}

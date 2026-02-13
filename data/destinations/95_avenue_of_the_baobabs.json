@@ -1,0 +1,57 @@
+{
+  "name": "Avenue of the Baobabs",
+  "location": "Menabe",
+  "state": null,
+  "country": "Madagascar",
+  "description": "An iconic dirt road lined with towering ancient baobab trees. This landscape is one of Madagascar's most photographed natural landmarks.",
+  "activities": [
+    "sunrise photography",
+    "sunset photography",
+    "road excursions",
+    "village visits",
+    "wildlife tours",
+    "cultural experiences",
+    "nature walks",
+    "guided trips"
+  ],
+  "scenery": [
+    "baobab trees",
+    "red earth roads",
+    "open plains",
+    "sunset skies",
+    "rural landscapes",
+    "dry forests",
+    "dramatic silhouettes"
+  ],
+  "amenities": [
+    "guesthouses",
+    "eco-lodges",
+    "tour operators",
+    "local eateries",
+    "transport services",
+    "guided excursions"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight to Morondava, then short drive",
+  "nearby_attractions": [
+    "Kirindy Forest",
+    "Morondava",
+    "Baobab in Love",
+    "Tsingy de Bemaraha",
+    "Belo-sur-Tsiribihina",
+    "Tsiribihina River"
+  ],
+  "keywords": [
+    "baobabs",
+    "landmark",
+    "photography",
+    "nature",
+    "road trip",
+    "madagascar"
+  ],
+  "latitude": -20.2507,
+  "longitude": 44.4187
+}

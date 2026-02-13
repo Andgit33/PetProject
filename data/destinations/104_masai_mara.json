@@ -1,0 +1,57 @@
+{
+  "name": "Masai Mara",
+  "location": "Rift Valley",
+  "state": null,
+  "country": "Kenya",
+  "description": "A world-famous safari reserve known for big-cat sightings and the Great Migration season. Masai Mara is a top East Africa wildlife destination.",
+  "activities": [
+    "game drives",
+    "balloon safaris",
+    "wildlife photography",
+    "cultural visits",
+    "birdwatching",
+    "sunset safaris",
+    "guided walks",
+    "nature education"
+  ],
+  "scenery": [
+    "savannah plains",
+    "river crossings",
+    "acacia landscapes",
+    "rolling grasslands",
+    "wildlife corridors",
+    "sunrise horizons",
+    "dramatic skies"
+  ],
+  "amenities": [
+    "safari camps",
+    "lodges",
+    "guided safaris",
+    "airstrip transfers",
+    "all-inclusive meals",
+    "park services"
+  ],
+  "best_season": [
+    "dry season",
+    "migration season"
+  ],
+  "travel_time": "Flight or drive from Nairobi to reserve camps",
+  "nearby_attractions": [
+    "Serengeti National Park",
+    "Ngorongoro Crater",
+    "Nairobi",
+    "Mara River",
+    "Loita Hills",
+    "Naivasha"
+  ],
+  "keywords": [
+    "safari",
+    "migration",
+    "wildlife",
+    "savannah",
+    "photography",
+    "adventure"
+  ],
+  "latitude": -1.4061,
+  "longitude": 35.1153
+}

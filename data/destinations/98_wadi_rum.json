@@ -1,0 +1,58 @@
+{
+  "name": "Wadi Rum",
+  "location": "Aqaba Governorate",
+  "state": null,
+  "country": "Jordan",
+  "description": "A protected red-sand desert valley of sandstone mountains and vast open horizons. Wadi Rum is known for jeep tours, desert camps, and cinematic landscapes.",
+  "activities": [
+    "jeep safaris",
+    "camel rides",
+    "desert camping",
+    "rock climbing",
+    "stargazing",
+    "hiking",
+    "photography",
+    "cultural experiences"
+  ],
+  "scenery": [
+    "red dunes",
+    "sandstone cliffs",
+    "rock arches",
+    "desert plains",
+    "canyons",
+    "sunset skies",
+    "night stars"
+  ],
+  "amenities": [
+    "desert camps",
+    "guided tours",
+    "local dining",
+    "transport services",
+    "adventure operators",
+    "visitor center"
+  ],
+  "best_season": [
+    "spring",
+    "fall",
+    "winter"
+  ],
+  "travel_time": "Drive from Aqaba or Amman to Wadi Rum village",
+  "nearby_attractions": [
+    "Lawrence Spring",
+    "Um Fruth Rock Bridge",
+    "Seven Pillars",
+    "Khazali Canyon",
+    "Petra",
+    "Aqaba"
+  ],
+  "keywords": [
+    "desert",
+    "adventure",
+    "camping",
+    "stargazing",
+    "dramatic",
+    "road trip"
+  ],
+  "latitude": 29.5321,
+  "longitude": 35.4202
+}

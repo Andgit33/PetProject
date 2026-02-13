@@ -1,0 +1,57 @@
+{
+  "name": "Bora Bora",
+  "location": "Society Islands",
+  "state": null,
+  "country": "French Polynesia",
+  "description": "A lagoon-fringed island paradise known for overwater bungalows and clear turquoise waters. Bora Bora is a premium destination for relaxation and marine activities.",
+  "activities": [
+    "snorkeling",
+    "lagoon cruises",
+    "beach relaxation",
+    "paddleboarding",
+    "scuba diving",
+    "sunset dining",
+    "photography",
+    "spa treatments"
+  ],
+  "scenery": [
+    "turquoise lagoon",
+    "coral reefs",
+    "volcanic peak",
+    "white-sand beaches",
+    "palm islets",
+    "sunset horizons",
+    "clear waters"
+  ],
+  "amenities": [
+    "luxury resorts",
+    "overwater villas",
+    "restaurants",
+    "spa facilities",
+    "boat transfers",
+    "water sports centers"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight via Tahiti to Bora Bora Airport",
+  "nearby_attractions": [
+    "Mount Otemanu",
+    "Matira Beach",
+    "Coral Gardens",
+    "Lagoonarium",
+    "Motu Tapu",
+    "Vaitape"
+  ],
+  "keywords": [
+    "island",
+    "luxury",
+    "lagoon",
+    "beaches",
+    "romantic",
+    "snorkeling"
+  ],
+  "latitude": -16.5004,
+  "longitude": -151.7415
+}

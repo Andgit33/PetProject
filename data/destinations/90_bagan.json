@@ -1,0 +1,57 @@
+{
+  "name": "Bagan",
+  "location": "Mandalay Region",
+  "state": null,
+  "country": "Myanmar",
+  "description": "An archaeological landscape dotted with thousands of ancient temples across a dry plain. Bagan is famous for sunrise balloon views and historic atmosphere.",
+  "activities": [
+    "temple exploration",
+    "sunrise viewing",
+    "balloon rides",
+    "cycling",
+    "photography",
+    "local market visits",
+    "boat trips",
+    "cultural tours"
+  ],
+  "scenery": [
+    "temple plains",
+    "sunrise skies",
+    "river views",
+    "dry landscapes",
+    "historic stupas",
+    "pagoda silhouettes",
+    "open horizons"
+  ],
+  "amenities": [
+    "hotels",
+    "guesthouses",
+    "restaurants",
+    "bike rentals",
+    "guided tours",
+    "transport services"
+  ],
+  "best_season": [
+    "winter",
+    "early spring"
+  ],
+  "travel_time": "Flights to Nyaung U or domestic transfer from Yangon",
+  "nearby_attractions": [
+    "Ananda Temple",
+    "Shwezigon Pagoda",
+    "Dhammayangyi",
+    "Irrawaddy River",
+    "Old Bagan",
+    "Mount Popa"
+  ],
+  "keywords": [
+    "historic",
+    "temples",
+    "sunrise",
+    "cultural",
+    "photography",
+    "iconic"
+  ],
+  "latitude": 21.1717,
+  "longitude": 94.8585
+}

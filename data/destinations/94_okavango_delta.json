@@ -1,0 +1,57 @@
+{
+  "name": "Okavango Delta",
+  "location": "Ngamiland",
+  "state": null,
+  "country": "Botswana",
+  "description": "A unique inland delta with seasonal floodplains rich in wildlife and birdlife. The Okavango delivers premium safari experiences by mokoro, boat, and game drive.",
+  "activities": [
+    "game drives",
+    "mokoro rides",
+    "boat safaris",
+    "birdwatching",
+    "photography",
+    "walking safaris",
+    "sunset cruises",
+    "luxury camping"
+  ],
+  "scenery": [
+    "floodplains",
+    "reed channels",
+    "savannah islands",
+    "wetlands",
+    "sunset horizons",
+    "acacia groves",
+    "river channels"
+  ],
+  "amenities": [
+    "safari lodges",
+    "tented camps",
+    "guided safaris",
+    "air transfers",
+    "all-inclusive dining",
+    "private concessions"
+  ],
+  "best_season": [
+    "dry season",
+    "flood season"
+  ],
+  "travel_time": "Flight to Maun, then light aircraft transfer",
+  "nearby_attractions": [
+    "Moremi Reserve",
+    "Chiefs Island",
+    "Khwai",
+    "Mombo Concession",
+    "Savuti",
+    "Chobe National Park"
+  ],
+  "keywords": [
+    "safari",
+    "wildlife",
+    "wetlands",
+    "luxury",
+    "adventure",
+    "nature"
+  ],
+  "latitude": -19.275,
+  "longitude": 22.675
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Barcelona",
+  "location": "Catalonia",
+  "state": null,
+  "country": "Spain",
+  "description": "A Mediterranean city celebrated for Gaudi architecture, beach access, and lively food culture. Barcelona balances urban creativity with coastal relaxation.",
+  "activities": [
+    "architecture tours",
+    "beach time",
+    "museum visits",
+    "dining",
+    "shopping",
+    "nightlife",
+    "walking tours",
+    "photography"
+  ],
+  "scenery": [
+    "modernist architecture",
+    "city beaches",
+    "hillside viewpoints",
+    "historic quarters",
+    "boulevards",
+    "harborfront",
+    "urban parks"
+  ],
+  "amenities": [
+    "hotels",
+    "restaurants",
+    "metro system",
+    "beach facilities",
+    "museums",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "summer",
+    "fall"
+  ],
+  "travel_time": "Direct flights to Barcelona El Prat Airport",
+  "nearby_attractions": [
+    "Sagrada Familia",
+    "Park Guell",
+    "Gothic Quarter",
+    "La Rambla",
+    "Barceloneta Beach",
+    "Montjuic"
+  ],
+  "keywords": [
+    "city",
+    "architecture",
+    "beach",
+    "culture",
+    "food",
+    "mediterranean"
+  ],
+  "latitude": 41.3874,
+  "longitude": 2.1686
+}

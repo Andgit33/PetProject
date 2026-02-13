@@ -1,0 +1,57 @@
+{
+  "name": "Nadi",
+  "location": "Viti Levu",
+  "state": null,
+  "country": "Fiji",
+  "description": "A key transport hub on Fiji's main island with easy access to beaches and offshore island chains. Nadi is a practical base for Mamanuca and Yasawa itineraries.",
+  "activities": [
+    "island hopping",
+    "snorkeling",
+    "beach relaxation",
+    "shopping",
+    "cultural tours",
+    "boat cruises",
+    "photography",
+    "dining"
+  ],
+  "scenery": [
+    "tropical coastline",
+    "offshore islands",
+    "coral waters",
+    "palm beaches",
+    "sunset bays",
+    "hillside views",
+    "lagoon channels"
+  ],
+  "amenities": [
+    "hotels",
+    "resorts",
+    "restaurants",
+    "marinas",
+    "airport services",
+    "tour operators"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "International flights to Nadi Airport",
+  "nearby_attractions": [
+    "Mamanuca Islands",
+    "Denarau Island",
+    "Sabeto Valley",
+    "Garden of the Sleeping Giant",
+    "Yasawa Islands",
+    "Coral Coast"
+  ],
+  "keywords": [
+    "island",
+    "beaches",
+    "snorkeling",
+    "hub",
+    "tropical",
+    "boat tours"
+  ],
+  "latitude": -17.7765,
+  "longitude": 177.435
+}

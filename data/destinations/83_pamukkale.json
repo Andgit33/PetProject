@@ -1,0 +1,57 @@
+{
+  "name": "Pamukkale",
+  "location": "Denizli",
+  "state": null,
+  "country": "Turkey",
+  "description": "A natural wonder of white travertine terraces filled with mineral-rich thermal water. Pamukkale combines unique geology with nearby ancient ruins.",
+  "activities": [
+    "thermal bathing",
+    "site walking",
+    "historical tours",
+    "photography",
+    "sunrise visits",
+    "museum visits",
+    "wellness relaxation",
+    "day trips"
+  ],
+  "scenery": [
+    "travertine terraces",
+    "thermal pools",
+    "rolling hills",
+    "ancient ruins",
+    "white mineral slopes",
+    "sunset skies",
+    "valley views"
+  ],
+  "amenities": [
+    "hotels",
+    "spa resorts",
+    "restaurants",
+    "guided tours",
+    "visitor center",
+    "local transport"
+  ],
+  "best_season": [
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Flight to Denizli or Izmir, then drive",
+  "nearby_attractions": [
+    "Hierapolis",
+    "Cleopatra Pool",
+    "Laodicea",
+    "Denizli Cable Car",
+    "Karahayit",
+    "Ancient Theater"
+  ],
+  "keywords": [
+    "thermal",
+    "geology",
+    "historic",
+    "wellness",
+    "photography",
+    "landmark"
+  ],
+  "latitude": 37.9167,
+  "longitude": 29.1173
+}

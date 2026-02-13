@@ -1,0 +1,57 @@
+{
+  "name": "Grand Canyon National Park",
+  "location": "Arizona",
+  "state": "AZ",
+  "country": "USA",
+  "description": "A vast desert canyon carved by the Colorado River, known for dramatic viewpoints and layered red rock walls. The park offers unforgettable sunrise and sunset panoramas.",
+  "activities": [
+    "hiking",
+    "viewpoint hopping",
+    "river rafting",
+    "helicopter tours",
+    "camping",
+    "photography",
+    "stargazing",
+    "scenic drives"
+  ],
+  "scenery": [
+    "canyon walls",
+    "desert plateaus",
+    "river gorges",
+    "rock layers",
+    "sunset vistas",
+    "mesas",
+    "cliffs"
+  ],
+  "amenities": [
+    "lodges",
+    "campgrounds",
+    "visitor centers",
+    "shuttle buses",
+    "restaurants",
+    "guided tours"
+  ],
+  "best_season": [
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Flight to Phoenix or Las Vegas, then drive to South Rim",
+  "nearby_attractions": [
+    "South Rim",
+    "North Rim",
+    "Desert View",
+    "Horseshoe Bend",
+    "Antelope Canyon",
+    "Lake Powell"
+  ],
+  "keywords": [
+    "canyon",
+    "desert",
+    "iconic",
+    "hiking",
+    "viewpoints",
+    "road trip"
+  ],
+  "latitude": 36.1069,
+  "longitude": -112.1129
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Ari Atoll",
+  "location": "Alif Alif and Alif Dhaal",
+  "state": null,
+  "country": "Maldives",
+  "description": "A renowned Maldives atoll for diving, snorkeling, and luxury island stays. Ari Atoll pairs well with Male Atoll in multi-island beach itineraries.",
+  "activities": [
+    "scuba diving",
+    "snorkeling",
+    "resort relaxation",
+    "whale shark excursions",
+    "sunset cruises",
+    "paddleboarding",
+    "photography",
+    "spa treatments"
+  ],
+  "scenery": [
+    "coral reefs",
+    "sandbanks",
+    "clear lagoons",
+    "palm islands",
+    "turquoise waters",
+    "sunset horizons",
+    "tropical seas"
+  ],
+  "amenities": [
+    "resorts",
+    "overwater villas",
+    "dive centers",
+    "speedboat transfers",
+    "restaurants",
+    "spa facilities"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Seaplane or speedboat from Male",
+  "nearby_attractions": [
+    "Male Atoll",
+    "Maldives",
+    "Maamigili",
+    "Rasdhoo",
+    "Dive sites",
+    "Resort islands"
+  ],
+  "keywords": [
+    "island",
+    "diving",
+    "snorkeling",
+    "lagoon",
+    "luxury",
+    "tropical"
+  ],
+  "latitude": 3.9167,
+  "longitude": 72.8167
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Rodrigues Island",
+  "location": "Mascarene Islands",
+  "state": null,
+  "country": "Mauritius",
+  "description": "A quiet island east of Mauritius with reef lagoons and laid-back coastal villages. Rodrigues adds a slower-paced stop to Mauritius and Reunion itineraries.",
+  "activities": [
+    "snorkeling",
+    "kitesurfing",
+    "beach relaxation",
+    "hiking",
+    "boat tours",
+    "cycling",
+    "photography",
+    "local cuisine"
+  ],
+  "scenery": [
+    "lagoon coastlines",
+    "coral reefs",
+    "rolling hills",
+    "remote beaches",
+    "island bays",
+    "cliff viewpoints",
+    "clear waters"
+  ],
+  "amenities": [
+    "guesthouses",
+    "small hotels",
+    "restaurants",
+    "car rentals",
+    "boat operators",
+    "tour guides"
+  ],
+  "best_season": [
+    "dry season",
+    "shoulder season"
+  ],
+  "travel_time": "Flight from Mauritius to Rodrigues",
+  "nearby_attractions": [
+    "Mauritius",
+    "Reunion Island",
+    "Port Mathurin",
+    "Ile aux Cocos",
+    "Mont Limon",
+    "Trou d Argent"
+  ],
+  "keywords": [
+    "island",
+    "lagoon",
+    "snorkeling",
+    "beaches",
+    "relaxed",
+    "tropical"
+  ],
+  "latitude": -19.7245,
+  "longitude": 63.4272
+}

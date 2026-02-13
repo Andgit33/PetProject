@@ -1,0 +1,58 @@
+{
+  "name": "Namib Desert",
+  "location": "Namib-Naukluft",
+  "state": null,
+  "country": "Namibia",
+  "description": "A vast desert of giant red dunes, stark salt pans, and wide-open skies. The Namib is a top destination for landscapes, solitude, and desert photography.",
+  "activities": [
+    "dune climbing",
+    "desert drives",
+    "sunrise tours",
+    "stargazing",
+    "photography",
+    "wildlife watching",
+    "scenic flights",
+    "camping"
+  ],
+  "scenery": [
+    "red sand dunes",
+    "salt pans",
+    "desert plains",
+    "rock formations",
+    "dry riverbeds",
+    "mountain silhouettes",
+    "night skies"
+  ],
+  "amenities": [
+    "desert lodges",
+    "campgrounds",
+    "guided tours",
+    "4x4 rentals",
+    "local restaurants",
+    "airstrip services"
+  ],
+  "best_season": [
+    "winter",
+    "spring",
+    "fall"
+  ],
+  "travel_time": "Flight to Windhoek, then drive or fly-in safari transfer",
+  "nearby_attractions": [
+    "Sossusvlei",
+    "Deadvlei",
+    "Dune 45",
+    "Sesriem Canyon",
+    "NamibRand",
+    "Swakopmund"
+  ],
+  "keywords": [
+    "desert",
+    "dunes",
+    "photography",
+    "wild",
+    "stargazing",
+    "adventure"
+  ],
+  "latitude": -24.728,
+  "longitude": 15.2993
+}
