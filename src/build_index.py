@@ -1,22 +1,31 @@
 import json
-from pathlib import Path
 import numpy as np
 import faiss
 from sentence_transformers import SentenceTransformer
-from typing import List, Dict, Optional
+from typing import Dict, Optional
 import torch
 import gc
 import time
 import os
-from geopy.geocoders import Nominatim
-from geopy.exc import GeocoderTimedOut, GeocoderServiceError
+try:
+    from geopy.geocoders import Nominatim
+    from geopy.exc import GeocoderTimedOut, GeocoderServiceError
+except ModuleNotFoundError:
+    Nominatim = None
+
+    class GeocoderTimedOut(Exception):
+        pass
+
+    class GeocoderServiceError(Exception):
+        pass
 from src.config import (
     DESTINATIONS_DIR,
-    DERIVED_DIR,
     DEFAULT_EMBEDDING_MODEL,
     INDEX_PATH,
     DESTINATIONS_PATH,
-    BASE_DIR
+    BASE_DIR,
+    GEOCODE_CACHE_PATH,
+    INDEX_ARTIFACT_PATHS,
 )
 
 class DestinationIndex:
@@ -28,6 +37,65 @@ class DestinationIndex:
         self.amenities_index = None
         self.location_index = None
         self.destinations = []
+
+    @staticmethod
+    def _cache_key(destination: Dict) -> str:
+        parts = [
+            str(destination.get("name", "")).strip().lower(),
+            str(destination.get("location", "")).strip().lower(),
+            str(destination.get("state", "")).strip().lower(),
+            str(destination.get("country", "")).strip().lower(),
+        ]
+        return "|".join(parts)
+
+    def _load_geocode_cache(self) -> Dict[str, Dict[str, float]]:
+        if not GEOCODE_CACHE_PATH.exists():
+            return {}
+        try:
+            payload = json.loads(GEOCODE_CACHE_PATH.read_text(encoding="utf-8"))
+            if isinstance(payload, dict):
+                return payload
+        except (json.JSONDecodeError, OSError, TypeError):
+            return {}
+        return {}
+
+    def _save_geocode_cache(self, cache: Dict[str, Dict[str, float]]) -> None:
+        GEOCODE_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        GEOCODE_CACHE_PATH.write_text(json.dumps(cache, indent=2), encoding="utf-8")
+
+    def _enrich_destinations_with_coordinates(self) -> None:
+        """Fill missing coordinates from source JSON files and derived geocode cache."""
+        geocode_cache = self._load_geocode_cache()
+
+        source_lookup: Dict[str, Dict] = {}
+        for dest_file in DESTINATIONS_DIR.glob("*.json"):
+            try:
+                payload = json.loads(dest_file.read_text(encoding="utf-8"))
+                source_lookup[dest_file.name] = payload
+            except (json.JSONDecodeError, OSError):
+                continue
+
+        for dest in self.destinations:
+            if dest.get("latitude") is not None and dest.get("longitude") is not None:
+                continue
+
+            filename = dest.get("filename")
+            source = source_lookup.get(filename) if filename else None
+            if source and source.get("latitude") is not None and source.get("longitude") is not None:
+                dest["latitude"] = source["latitude"]
+                dest["longitude"] = source["longitude"]
+                continue
+
+            cache_key = self._cache_key(dest)
+            cached = geocode_cache.get(cache_key)
+            if cached:
+                if cached.get("latitude") is not None and cached.get("longitude") is not None:
+                    dest["latitude"] = cached["latitude"]
+                    dest["longitude"] = cached["longitude"]
+
+    @staticmethod
+    def _artifacts_exist() -> bool:
+        return all(path.exists() for path in INDEX_ARTIFACT_PATHS)
         
     def _initialize_model(self):
         """Initialize the embedding model."""
@@ -128,6 +196,10 @@ class DestinationIndex:
         # Skip if already has coordinates
         if 'latitude' in destination and 'longitude' in destination:
             return destination['latitude'], destination['longitude']
+
+        # Geocoding is optional at runtime. If geopy is unavailable, skip gracefully.
+        if Nominatim is None:
+            return None, None
         
         try:
             geolocator = Nominatim(user_agent="road_trip_planner_index_build/1.0")
@@ -221,6 +293,8 @@ class DestinationIndex:
     
     def build_index(self):
         """Build the FAISS index from destination files."""
+        self.destinations = []
+
         # Load all destination files
         destination_files = list(DESTINATIONS_DIR.glob("*.json"))
         if not destination_files:
@@ -237,21 +311,28 @@ class DestinationIndex:
         scenery_embeddings = []
         amenities_embeddings = []
         location_embeddings = []
-        
+
+        geocode_cache = self._load_geocode_cache()
         # Track which destinations need geocoding (for batch processing with rate limiting)
         destinations_to_geocode = []
-        
+
         for dest_file in destination_files:
             try:
                 # Load destination
-                destination = json.loads(dest_file.read_text())
+                destination = json.loads(dest_file.read_text(encoding="utf-8"))
                 
                 # Store filename for reference
                 destination["filename"] = dest_file.name
-                
+
+                cache_key = self._cache_key(destination)
+                cached_coords = geocode_cache.get(cache_key)
+                if cached_coords and "latitude" not in destination and "longitude" not in destination:
+                    destination["latitude"] = cached_coords.get("latitude")
+                    destination["longitude"] = cached_coords.get("longitude")
+
                 # Check if geocoding is needed (we'll do it in batch after loading all)
                 if 'latitude' not in destination or 'longitude' not in destination:
-                    destinations_to_geocode.append((dest_file, destination))
+                    destinations_to_geocode.append(destination)
                 
                 self.destinations.append(destination)
                 
@@ -272,25 +353,18 @@ class DestinationIndex:
         
         # Geocode destinations that need coordinates (for map display)
         if destinations_to_geocode:
-            print(f"\n🌍 Geocoding {len(destinations_to_geocode)} destinations for map display...")
+            print(f"\nGeocoding {len(destinations_to_geocode)} destinations for map display...")
             print("(This may take a while due to rate limiting - maps will work after this completes)")
-            for dest_file, destination in destinations_to_geocode:
+            for destination in destinations_to_geocode:
                 lat, lon = self._geocode_destination(destination)
                 if lat and lon:
                     destination['latitude'] = lat
                     destination['longitude'] = lon
-                    # Save updated destination back to file
-                    with open(dest_file, 'w') as f:
-                        json.dump(destination, f, indent=2)
-                    # Update the destination in self.destinations (find it by filename)
-                    for dest in self.destinations:
-                        if dest.get('filename') == dest_file.name:
-                            dest['latitude'] = lat
-                            dest['longitude'] = lon
-                            break
-                    print(f"  ✓ Geocoded: {destination.get('name', dest_file.stem)}")
+                    geocode_cache[self._cache_key(destination)] = {"latitude": lat, "longitude": lon}
+                    print(f"  Geocoded: {destination.get('name', 'Unknown destination')}")
                 else:
-                    print(f"  ✗ Could not geocode: {destination.get('name', dest_file.stem)}")
+                    print(f"  Could not geocode: {destination.get('name', 'Unknown destination')}")
+            self._save_geocode_cache(geocode_cache)
             print("Geocoding complete.\n")
         
         try:
@@ -339,37 +413,22 @@ class DestinationIndex:
     
     def load_index(self):
         """Load the index and destinations from disk. Auto-builds if index doesn't exist."""
-        if not INDEX_PATH.with_suffix('.activities.idx').exists():
-            # Auto-build index if it doesn't exist (useful for Streamlit Cloud deployments)
-            print("Index files not found. Building index automatically...")
+        if not self._artifacts_exist():
+            print("Index artifacts missing. Building index automatically...")
             self.build_index()
             return
-        
-        # Load destinations
-        with open(DESTINATIONS_PATH, 'r') as f:
-            self.destinations = json.load(f)
-        
-        # Merge coordinates from original JSON files (always sync from source of truth)
-        # This ensures coordinates are always up-to-date even if index was built before coordinates were added
-        for dest in self.destinations:
-            filename = dest.get('filename')
-            if filename:
-                # Try to load coordinates from original JSON file
-                dest_file = DESTINATIONS_DIR / filename
-                if dest_file.exists():
-                    try:
-                        original_data = json.loads(dest_file.read_text())
-                        if 'latitude' in original_data and 'longitude' in original_data:
-                            dest['latitude'] = original_data['latitude']
-                            dest['longitude'] = original_data['longitude']
-                    except Exception:
-                        pass  # If we can't read the file, just continue
-        
-        # Load indices
-        self.activities_index = faiss.read_index(str(INDEX_PATH.with_suffix('.activities.idx')))
-        self.scenery_index = faiss.read_index(str(INDEX_PATH.with_suffix('.scenery.idx')))
-        self.amenities_index = faiss.read_index(str(INDEX_PATH.with_suffix('.amenities.idx')))
-        self.location_index = faiss.read_index(str(INDEX_PATH.with_suffix('.location.idx')))
-        
-        print(f"Loaded index with {len(self.destinations)} destinations")
+        try:
+            with open(DESTINATIONS_PATH, 'r') as f:
+                self.destinations = json.load(f)
+            self._enrich_destinations_with_coordinates()
 
+            self.activities_index = faiss.read_index(str(INDEX_PATH.with_suffix('.activities.idx')))
+            self.scenery_index = faiss.read_index(str(INDEX_PATH.with_suffix('.scenery.idx')))
+            self.amenities_index = faiss.read_index(str(INDEX_PATH.with_suffix('.amenities.idx')))
+            self.location_index = faiss.read_index(str(INDEX_PATH.with_suffix('.location.idx')))
+        except Exception:
+            print("Index artifacts are incomplete or corrupted. Rebuilding index...")
+            self.build_index()
+            return
+
+        print(f"Loaded index with {len(self.destinations)} destinations")

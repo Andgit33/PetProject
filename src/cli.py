@@ -6,7 +6,6 @@ import typer
 from rich.console import Console
 from rich.table import Table
 from rich.panel import Panel
-from pathlib import Path
 from src.build_index import DestinationIndex
 from src.query import TripPlanner
 
@@ -20,7 +19,7 @@ def build():
     try:
         index = DestinationIndex()
         index.build_index()
-        console.print("[bold green]✓ Index built successfully![/bold green]")
+        console.print("[bold green]Index built successfully.[/bold green]")
     except Exception as e:
         console.print(f"[bold red]Error:[/bold red] {e}")
         raise typer.Exit(1)
@@ -102,7 +101,7 @@ def interactive():
         query = typer.prompt("\n[cyan]What kind of destination are you looking for?[/cyan]")
         
         if query.lower() in ['quit', 'exit', 'q']:
-            console.print("[bold green]Happy travels! 🗺️[/bold green]")
+            console.print("[bold green]Happy travels![/bold green]")
             break
         
         try:
@@ -123,4 +122,3 @@ def interactive():
 
 if __name__ == "__main__":
     app()
-

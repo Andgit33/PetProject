@@ -10,7 +10,9 @@ conda env create -f env.yml
 conda activate road-trip-planner
 
 # Or using pip
-pip install sentence-transformers faiss-cpu numpy torch streamlit plotly rich typer pydantic geopy pandas
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
 ## 2. Build the Index (Optional)
@@ -46,11 +48,12 @@ streamlit run UI.py
 This will open a browser window with an interactive interface where you can:
 - Enter your travel preferences in natural language
 - Adjust weights for different aspects (activities, scenery, amenities, location)
-- View results with visual score breakdowns (charts, gauges, progress bars)
-- See interactive maps for each destination
+- View premium result cards with score breakdowns
+- Browse a map-first Explore mode
+- Compare shortlisted destinations in a dedicated comparison studio
+- Build a nearby-stop itinerary around a selected destination
 - Filter by country, budget level, and best season
-- Download results as text file
-- See detailed destination information with full metadata
+- Download a trip brief as Markdown
 - **Note:** On first run, the index will build automatically (you'll see a progress message)
 
 ### Using the CLI
@@ -101,16 +104,19 @@ python query_example.py
 
 ```
 road_trip_planner/
+├── UI.py                   # Streamlit entrypoint
+├── tests/                  # Pytest suite
 ├── src/
-│   ├── config.py          # Configuration
-│   ├── build_index.py     # Index building
-│   ├── query.py           # Query interface
-│   └── cli.py             # Command-line interface
+│   ├── config.py           # Paths and defaults
+│   ├── build_index.py      # Index building and artifact loading
+│   ├── query.py            # Semantic ranking engine
+│   ├── cli.py              # Command-line interface
+│   └── app/                # Streamlit modules (state/services/views/components)
 ├── data/
-│   ├── destinations/       # Your JSON destination files
-│   └── derived/index/     # Generated indices (auto-created)
-├── build_index.py         # Standalone build script
-├── query_example.py       # Example query script
+│   ├── destinations/       # Destination source files
+│   └── derived/index/      # Generated indices (auto-created)
+├── build_index.py          # Standalone build script
+├── query_example.py        # Example query script
 └── README.md
 ```
 
@@ -121,5 +127,14 @@ road_trip_planner/
 3. **Experiment with queries**: Try different search terms
 4. **Extend functionality**: Add route planning, weather data, etc.
 
-Happy road tripping! 🗺️
+## Run Tests
 
+```bash
+pytest -q
+```
+
+## Pre-Deployment Check
+
+```bash
+python -m compileall src UI.py
+```

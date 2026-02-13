@@ -1,4 +1,4 @@
-# Road Trip Planner 🗺️
+# Road Trip Planner
 
 Discover destinations that actually match your travel vibe. Road Trip Planner combines a curated catalog of 50 hand-crafted locations with semantic search, weighted scoring, and an expressive Streamlit UI so you can describe your ideal getaway and get tailored suggestions instantly.
 
@@ -18,7 +18,7 @@ Discover destinations that actually match your travel vibe. Road Trip Planner co
 1. **Destination catalog** – `data/destinations/` holds JSON profiles describing activities, scenery, amenities, and metadata for 50 destinations.
 2. **Index building** – `src/build_index.py` turns each profile into four embeddings (activities, scenery, amenities, location) using `sentence-transformers/paraphrase-MiniLM-L3-v2` and stores them in FAISS indices under `data/derived/index/`.
 3. **Semantic search** – `TripPlanner` (in `src/query.py`) embeds your query, performs cosine-similarity search across every destination, applies your weights, and returns ranked matches.
-4. **Streamlit experience** – `UI.py` wraps the search in a friendly interface, adds filters (country, budget, season), geocodes destinations for map previews, and handles sharing/downloading the results.
+4. **Streamlit experience** – `UI.py` acts as a thin orchestrator over modular app layers (`src/app/views`, `src/app/components`, `src/app/services`), including map-first exploration, comparison studio, itinerary mode, and shareable URL state.
 
 ---
 
@@ -27,11 +27,13 @@ Discover destinations that actually match your travel vibe. Road Trip Planner co
 ```
 road_trip_planner/
 ├── UI.py                  # Streamlit app
+├── tests/                 # Pytest coverage for core workflows
 ├── src/
-│   ├── config.py          # Paths, defaults, Pydantic models
+│   ├── config.py          # Paths and defaults
 │   ├── build_index.py     # DestinationIndex builder
 │   ├── query.py           # TripPlanner search logic
-│   └── cli.py             # Typer-powered CLI
+│   ├── cli.py             # Typer-powered CLI
+│   └── app/               # Streamlit app modules (state/services/views/components)
 ├── data/
 │   ├── destinations/      # Source JSON files (tracked)
 │   └── derived/index/     # Generated FAISS indices + cache (gitignored)
@@ -48,7 +50,7 @@ road_trip_planner/
 ### Requirements
 - Python **3.11** (matches Streamlit Cloud)
 - Conda **or** virtualenv
-- Internet access for the geocoding feature (Nominatim)
+- Optional internet access if you add new destinations without coordinates and want automatic geocoding
 
 ### Installation
 ```bash
@@ -83,9 +85,12 @@ streamlit run UI.py
 From there you can:
 1. **Describe your trip** in natural language.
 2. **Adjust weights** so the ranking favors activities, scenery, amenities, or location.
-3. **Apply filters** (country list is populated from the destination files, budget tier is inferred automatically, season filters exact matches).
-4. **Explore results** – each destination shows a match score, charted breakdowns, inferred budget badge, key facts, map, and expandable metadata.
-5. **Download** the top matches as a text summary to share with friends or keep for planning.
+3. **Apply filters** with candidate-pool search before truncation (fewer false “no results” cases).
+4. **Explore results** – premium cards, score breakdowns, inferred budget badges, and destination maps.
+5. **Use Explore Mode** for a map-first browse + quick shortlist actions.
+6. **Use Compare Studio** for side-by-side radar comparison of up to three destinations.
+7. **Use Itinerary** to generate nearby loop stops around a pinned destination.
+8. **Download** a trip brief as Markdown.
 
 ### CLI
 ```bash
@@ -125,9 +130,42 @@ Add new destinations by copying an existing file, editing the values, and rerunn
 ## Troubleshooting
 
 - **“Index not found”** – the auto-build will kick in as long as `data/destinations/` exists. If it doesn’t, copy the JSON files from the repo.
-- **Geocoding errors** – requires internet access. The app hides the map if Nominatim fails and continues gracefully.
+- **Geocoding errors** – only relevant for new destination files missing latitude/longitude. Existing catalog entries already include coordinates.
 - **Weights feel ineffective** – make sure you let the search finish after changing sliders. The system searches *every* destination before applying weights, so they should have noticeable impact once the index is ready.
 - **First run feels slow** – embedding + FAISS build can take a couple of minutes on Streamlit Cloud; subsequent searches are instant because everything is cached.
+
+---
+
+## Testing
+
+```bash
+pytest -q
+```
+
+Additional pre-deploy check:
+
+```bash
+python -m compileall src UI.py
+```
+
+---
+
+## Security Notes
+
+- Source destination files under `data/destinations/` are never mutated at runtime.
+- UI components that render HTML escape dynamic text before display.
+- There is no `eval`/`exec` usage and no embedded credentials in the repository.
+- Geocoding is best-effort and optional. If geopy/Nominatim is unavailable, the app degrades gracefully.
+
+---
+
+## Deployment Checklist
+
+1. Use Python `3.11` (`runtime.txt` is pinned to 3.11).
+2. Install dependencies from `requirements.txt`.
+3. Run `pytest -q`.
+4. Launch once with `streamlit run UI.py` to warm caches/index artifacts.
+5. Deploy with `UI.py` as the Streamlit entrypoint.
 
 ---
 
@@ -144,4 +182,3 @@ Add new destinations by copying an existing file, editing the values, and rerunn
 ## License
 
 MIT License – see `LICENSE`.
-

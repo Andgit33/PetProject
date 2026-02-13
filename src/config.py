@@ -1,13 +1,10 @@
 from pathlib import Path
-from typing import Optional, Dict, List
-from pydantic import BaseModel, Field
 import os
 
 # Base directories
 BASE_DIR = Path(__file__).parent.parent
 DATA_DIR = BASE_DIR / "data"
 DERIVED_DIR = DATA_DIR / "derived"
-MODELS_DIR = BASE_DIR / "models"
 
 # Input directories
 DESTINATIONS_DIR = DATA_DIR / "destinations"
@@ -15,6 +12,14 @@ DESTINATIONS_DIR = DATA_DIR / "destinations"
 # Output directories
 INDEX_PATH = DERIVED_DIR / "index" / "index"
 DESTINATIONS_PATH = DERIVED_DIR / "index" / "destinations.json"
+GEOCODE_CACHE_PATH = DERIVED_DIR / "geocode_cache.json"
+INDEX_ARTIFACT_PATHS = [
+    DESTINATIONS_PATH,
+    INDEX_PATH.with_suffix(".activities.idx"),
+    INDEX_PATH.with_suffix(".scenery.idx"),
+    INDEX_PATH.with_suffix(".amenities.idx"),
+    INDEX_PATH.with_suffix(".location.idx"),
+]
 
 # Model paths
 DEFAULT_EMBEDDING_MODEL = "sentence-transformers/paraphrase-MiniLM-L3-v2"
@@ -33,27 +38,5 @@ MATCH_WEIGHTS = {
 }
 
 # Create necessary directories
-for dir_path in [DERIVED_DIR, INDEX_PATH.parent, MODELS_DIR]:
+for dir_path in [DERIVED_DIR, INDEX_PATH.parent, GEOCODE_CACHE_PATH.parent]:
     dir_path.mkdir(parents=True, exist_ok=True)
-
-# Pydantic models for type safety
-class Destination(BaseModel):
-    name: str
-    location: str
-    state: Optional[str] = None
-    country: str = "USA"
-    description: str
-    activities: List[str]
-    scenery: List[str]
-    amenities: List[str]
-    best_season: List[str]
-    travel_time: Optional[str] = None
-    nearby_attractions: List[str] = Field(default_factory=list)
-    keywords: List[str] = Field(default_factory=list)
-
-class MatchResult(BaseModel):
-    destination: str
-    score: float
-    explanation: str
-    matching_aspects: List[str]
-
