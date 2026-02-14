@@ -250,6 +250,21 @@ class TripPlanner:
         Returns:
             List of destination matches with scores
         """
+        try:
+            top_k = int(top_k)
+        except (TypeError, ValueError) as exc:
+            raise ValueError("top_k must be an integer >= 1") from exc
+        if top_k < 1:
+            raise ValueError("top_k must be >= 1")
+
+        if candidate_k is not None:
+            try:
+                candidate_k = int(candidate_k)
+            except (TypeError, ValueError) as exc:
+                raise ValueError("candidate_k must be an integer >= 1 when provided") from exc
+            if candidate_k < 1:
+                raise ValueError("candidate_k must be >= 1 when provided")
+
         if not query_text.strip():
             return []
 
@@ -268,7 +283,7 @@ class TripPlanner:
         if candidate_k is None:
             search_k = num_destinations
         else:
-            search_k = min(num_destinations, max(int(candidate_k), int(top_k)))
+            search_k = min(num_destinations, max(candidate_k, top_k))
 
         activities_scores, activities_indices = self.index.activities_index.search(
             query_embeddings["activities"].reshape(1, -1), search_k

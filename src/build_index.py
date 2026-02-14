@@ -48,6 +48,10 @@ class DestinationIndex:
         ]
         return "|".join(parts)
 
+    @staticmethod
+    def _has_coordinates(destination: Dict) -> bool:
+        return destination.get("latitude") is not None and destination.get("longitude") is not None
+
     def _load_geocode_cache(self) -> Dict[str, Dict[str, float]]:
         if not GEOCODE_CACHE_PATH.exists():
             return {}
@@ -76,12 +80,12 @@ class DestinationIndex:
                 continue
 
         for dest in self.destinations:
-            if dest.get("latitude") is not None and dest.get("longitude") is not None:
+            if self._has_coordinates(dest):
                 continue
 
             filename = dest.get("filename")
             source = source_lookup.get(filename) if filename else None
-            if source and source.get("latitude") is not None and source.get("longitude") is not None:
+            if source and self._has_coordinates(source):
                 dest["latitude"] = source["latitude"]
                 dest["longitude"] = source["longitude"]
                 continue
@@ -89,7 +93,7 @@ class DestinationIndex:
             cache_key = self._cache_key(dest)
             cached = geocode_cache.get(cache_key)
             if cached:
-                if cached.get("latitude") is not None and cached.get("longitude") is not None:
+                if self._has_coordinates(cached):
                     dest["latitude"] = cached["latitude"]
                     dest["longitude"] = cached["longitude"]
 
@@ -99,6 +103,7 @@ class DestinationIndex:
         
     def _initialize_model(self):
         """Initialize the embedding model."""
+        original_hf_offline = os.environ.get("HF_HUB_OFFLINE")
         try:
             if torch.cuda.is_available():
                 torch.cuda.empty_cache()
@@ -128,7 +133,6 @@ class DestinationIndex:
                         break
             
             # If model exists locally, use it directly and set environment variable to prevent downloads
-            original_hf_offline = os.environ.get("HF_HUB_OFFLINE")
             if local_model_path:
                 # Set environment variable to prevent HuggingFace Hub from downloading
                 # This prevents any network requests even for missing dependencies
@@ -139,20 +143,12 @@ class DestinationIndex:
                 os.environ.pop("HF_HUB_OFFLINE", None)  # Ensure it's not set
                 model_to_load = self.model_path
             
-            try:
-                self.model = SentenceTransformer(
-                    model_to_load,
-                    device='cpu',
-                    cache_folder=str(cache_dir),
-                    use_auth_token=False
-                )
-            finally:
-                # Restore original HF_HUB_OFFLINE value after loading
-                if local_model_path:
-                    if original_hf_offline is None:
-                        os.environ.pop("HF_HUB_OFFLINE", None)
-                    else:
-                        os.environ["HF_HUB_OFFLINE"] = original_hf_offline
+            self.model = SentenceTransformer(
+                model_to_load,
+                device='cpu',
+                cache_folder=str(cache_dir),
+                use_auth_token=False
+            )
             
             self.model.eval()
             
@@ -161,9 +157,12 @@ class DestinationIndex:
                 
             return
         except Exception as e:
-            # Reset environment variable on error
-            os.environ.pop("HF_HUB_OFFLINE", None)
             raise RuntimeError(f"Failed to initialize model: {str(e)}")
+        finally:
+            if original_hf_offline is None:
+                os.environ.pop("HF_HUB_OFFLINE", None)
+            else:
+                os.environ["HF_HUB_OFFLINE"] = original_hf_offline
     
     def _embed_text(self, text: str) -> np.ndarray:
         """Generate embedding for a text using the model."""
@@ -194,7 +193,7 @@ class DestinationIndex:
     def _geocode_destination(self, destination: Dict) -> tuple[Optional[float], Optional[float]]:
         """Geocode a destination and return lat/lon. Returns (None, None) if geocoding fails."""
         # Skip if already has coordinates
-        if 'latitude' in destination and 'longitude' in destination:
+        if self._has_coordinates(destination):
             return destination['latitude'], destination['longitude']
 
         # Geocoding is optional at runtime. If geopy is unavailable, skip gracefully.
@@ -326,12 +325,12 @@ class DestinationIndex:
 
                 cache_key = self._cache_key(destination)
                 cached_coords = geocode_cache.get(cache_key)
-                if cached_coords and "latitude" not in destination and "longitude" not in destination:
+                if cached_coords and not self._has_coordinates(destination):
                     destination["latitude"] = cached_coords.get("latitude")
                     destination["longitude"] = cached_coords.get("longitude")
 
                 # Check if geocoding is needed (we'll do it in batch after loading all)
-                if 'latitude' not in destination or 'longitude' not in destination:
+                if not self._has_coordinates(destination):
                     destinations_to_geocode.append(destination)
                 
                 self.destinations.append(destination)
@@ -357,7 +356,7 @@ class DestinationIndex:
             print("(This may take a while due to rate limiting - maps will work after this completes)")
             for destination in destinations_to_geocode:
                 lat, lon = self._geocode_destination(destination)
-                if lat and lon:
+                if lat is not None and lon is not None:
                     destination['latitude'] = lat
                     destination['longitude'] = lon
                     geocode_cache[self._cache_key(destination)] = {"latitude": lat, "longitude": lon}
@@ -426,8 +425,8 @@ class DestinationIndex:
             self.scenery_index = faiss.read_index(str(INDEX_PATH.with_suffix('.scenery.idx')))
             self.amenities_index = faiss.read_index(str(INDEX_PATH.with_suffix('.amenities.idx')))
             self.location_index = faiss.read_index(str(INDEX_PATH.with_suffix('.location.idx')))
-        except Exception:
-            print("Index artifacts are incomplete or corrupted. Rebuilding index...")
+        except (OSError, json.JSONDecodeError, RuntimeError, ValueError, TypeError) as exc:
+            print(f"Index artifacts are incomplete or corrupted ({exc}). Rebuilding index...")
             self.build_index()
             return
 

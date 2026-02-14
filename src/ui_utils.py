@@ -83,7 +83,7 @@ def find_nearby_destinations(target_dest, all_destinations, max_distance_km=500,
     Find other destinations within max_distance_km of the target destination.
     Returns a sorted list of matches (closest first).
     """
-    if not target_dest.get('latitude') or not target_dest.get('longitude'):
+    if target_dest.get('latitude') is None or target_dest.get('longitude') is None:
         return []
     
     target_lat = target_dest['latitude']
@@ -97,7 +97,7 @@ def find_nearby_destinations(target_dest, all_destinations, max_distance_km=500,
             continue
             
         # Skip if coords missing
-        if not dest.get('latitude') or not dest.get('longitude'):
+        if dest.get('latitude') is None or dest.get('longitude') is None:
             continue
             
         dist = haversine_distance(

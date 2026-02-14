@@ -1,3 +1,5 @@
+import pytest
+
 from src.query import TripPlanner
 
 
@@ -33,3 +35,17 @@ def test_generate_explanation_uses_stopword_aware_matching():
     assert "Why this matches" in explanation
     assert any(item.startswith("Activity:") for item in matching)
     assert any(item.startswith("Scenery:") for item in matching)
+
+
+def test_search_destinations_rejects_invalid_top_k():
+    planner = TripPlanner.__new__(TripPlanner)
+
+    with pytest.raises(ValueError, match="top_k"):
+        planner.search_destinations("mountain trip", top_k=0)
+
+
+def test_search_destinations_rejects_invalid_candidate_k():
+    planner = TripPlanner.__new__(TripPlanner)
+
+    with pytest.raises(ValueError, match="candidate_k"):
+        planner.search_destinations("mountain trip", top_k=3, candidate_k=0)
